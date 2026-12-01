@@ -1,7 +1,7 @@
 # Plan: 2026-10-21 to 2026-11-11
 
-> **Current plan: see "## From 2026-11-19: fluency plan" below.** It replaces the 2026-11-01
-> weekly table. Older sections stay as history.
+> **Current plan: see "## 2026-12-02 to 12-16: France trip prep" below** (trip starts 2026-12-17).
+> After the trip, back to "## From 2026-11-19: fluency plan". Older sections stay as history.
 
 Two months of logs show knowledge and listening growing, and cold production flat
 (A2 fix 5/30, B1d 0/10 first attempt). The same errors repeat. This plan narrows the
@@ -612,6 +612,69 @@ le visage, faire la gueule, avoir la gueule de bois. Recognise only: la came, se
 
 **Gist follow-ups:** passionné/e → "passionate about / keen on" (not done). Retire candidates: la litote,
 un aparté, recenser, la nappe, tronquer.
+
+## 2026-12-02 to 12-16: France trip prep
+
+He leaves for France on 2026-12-17. Goal (his words, 2026-12-01): express himself freely in many domains,
+towards B2. Two weeks will not change the band; they can remove the freezing: ready answers for the
+conversations he will really have, fewer long pauses. He also speaks with Claude voice in other sessions
+(from 2026-12-01): that is the speaking block.
+
+### The day (about 60 min)
+
+| min | block | rule |
+|---|---|---|
+| 15 | **Claude voice**, one scenario a day (lists below) | Starter prompt below. Paste the end recap here: gaps become frames and cards |
+| 20 | **Real-speed listening**: Easy French street interviews, French subtitles | How people will talk to him, not RFI register |
+| 15 | **Cards, reviews only** | No new words except spoken batch 2 and the gaps from voice recaps. Stop when tired misses start |
+| 10 | **Say aloud** 5 sentences from the day's recap until they come out without a pause | |
+
+Starter prompt for the voice session:
+> On parle de [domaine]. Pose-moi des questions, contredis-moi, et parle à vitesse normale. Ne corrige pas
+> pendant qu'on parle. À la fin, donne-moi : 5 choses que je n'ai pas su dire, avec la bonne phrase, et mes
+> 3 erreurs les plus fréquentes.
+
+### Week 1 (12-02 to 12-08): situations
+
+1. Introducing himself: job, Israel, why French
+2. Café and restaurant: ordering, a problem with the bill
+3. Transport: a train delay, asking the way
+4. Hotel or apartment: something broken
+5. Pharmacy, feeling sick
+6. Shopping: a return, a size
+7. Making plans: *ça te dit ?*, *on se retrouve où ?*
+
+### Week 2 (12-09 to 12-16): opinions
+
+8. His work and AI
+9. The week's news
+10. Life in Israel (he will be asked)
+11. A film or series (*Dix pour cent*, *Lupin*)
+12. France as he sees it
+13-14. Two real conversations (tandem) as a dress rehearsal
+
+### Also
+
+- Rescue kit (`study-log/rescue.bank.js`, 18/20 on 11-15): one cold pass in week 1, one the day before he leaves.
+- Spoken French batch 2 (queued since 11-27) goes into cards now.
+- DELF: TP sujet 5 ex 2 on 12-02, then paused until after the trip. Monthly measures move from 12-19 to
+  after his return.
+
+### 2026-12-01: DELF TP sujet 5, CO ex 1 (vide-greniers, 1:40, once, 5 pts)
+
+**3/5**, first attempt. Q1 (organiser: *par le biais d'une association*) lost to the matching-word trap
+(*brocanteur*). Q2 (dealers opposed: *la grogne des brocanteurs qui crient à la concurrence déloyale*) lost to
+vocabulary. Did not know *vide-grenier* before the audio. Ex 2 (`tp5-ex2`, nounous, 2:43, twice, 20 pts) built,
+not sat: he was tired, did card reviews instead (687 due, 133 new).
+
+Words from ex 1, cap 10 a day: vide-grenier, commune, par le biais de, crier à, faire l'objet de, réclamer,
+manifestation (event / protest), se durcir, rigueur / à la rigueur, pièce d'identité; then la grogne, déloyal.
+Card fixes: la voie (road / lane / track, not "the way"), le bac (+ baccalauréat), à mesure que (au fur et),
+vis-à-vis de (towards / regarding / compared to), le joyau (crown jewel), bousculer (jostle / rush / shake up).
+Retire: ça déchire ! (duplicate of déchirer), la sucette, broder.
+
+Frames from his own French: *ce que* + subject + verb (*je ne sais pas ce qu'est un vide-grenier*);
+*beaucoup de* + noun; *penser* + infinitive = plan to (*je pense les faire*); *proche du B2*.
 
 ## Next (from 2026-11-19)
 
