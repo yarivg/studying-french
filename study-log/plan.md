@@ -665,13 +665,44 @@ Starter prompt for the voice session:
 **3/5**, first attempt. Q1 (organiser: *par le biais d'une association*) lost to the matching-word trap
 (*brocanteur*). Q2 (dealers opposed: *la grogne des brocanteurs qui crient à la concurrence déloyale*) lost to
 vocabulary. Did not know *vide-grenier* before the audio. Ex 2 (`tp5-ex2`, nounous, 2:43, twice, 20 pts) built,
-not sat: he was tired, did card reviews instead (687 due, 133 new).
+sat 12-02 (below): he was tired on 12-01 and did card reviews instead (687 due, 133 new).
 
 Words from ex 1, cap 10 a day: vide-grenier, commune, par le biais de, crier à, faire l'objet de, réclamer,
 manifestation (event / protest), se durcir, rigueur / à la rigueur, pièce d'identité; then la grogne, déloyal.
 Card fixes: la voie (road / lane / track, not "the way"), le bac (+ baccalauréat), à mesure que (au fur et),
 vis-à-vis de (towards / regarding / compared to), le joyau (crown jewel), bousculer (jostle / rush / shake up).
 Retire: ça déchire ! (duplicate of déchirer), la sucette, broder.
+
+### 2026-12-02: DELF TP sujet 5, CO ex 2 (nounous, 2:43, twice, 20 pts)
+
+**7/20**, first attempt. Full paper **10/25** (ex 1 3/5). Earlier: FEI TP ex 1 14/25, junior ex 1 15.5/25,
+TP4 ex 2 8/20. Month-1 target 12/25.
+
+| Q | his | key | pts | cause |
+|---|---|---|---|---|
+| 1 | 300 / 145 | 300 000 nounous / 740 000 enfants | 0/2 | numbers: *mille* dropped, 740 not heard |
+| 2 | parents qui ont une nounou | le ministre délégué à la famille | 0/1 | first 20 s again |
+| 3 | B, chez les parents | A, chez elles | 0/1 | negation trap: *il ne s'agit pas des nounous qui viennent chez vous mais...* |
+| 4 | contrat de travail écrit | + fiches de salaire | 1/2 | second answer missed |
+| 5 | C, à la journée | A, à la semaine | 0/1 | negation trap: *ne travailleront plus à la journée mais à la semaine* |
+| 6 | motif médical | enfant malade + certificat médical | 1/2 | |
+| 7 | C, 4 | B, 3 | 0/1 | numbers: *3 équivalents plein temps, 2 à plein temps et 2 à mi-temps* |
+| 8 | 540 | 540 / < 300 / > 900 | 1/3 | numbers |
+| 9 | blank | les nounous elles-mêmes | 0/1.5 | *fixer elles-mêmes leur date de congés* |
+| 10 | C | C | 1/1 | |
+| 11 | CAP | formation de 60 heures | 0/1.5 | order: 60 h before the first child, the CAP comes later |
+| 12 | professionnaliser + attirer plus de nounous | same | 3/3 | |
+
+Two causes cost 9.5 of the 13 lost points: **numbers** (Q1, 7, 8: 5 pts) and the **contrast frame** *ne... plus X
+mais Y* / *il ne s'agit pas de X mais de Y*, where he wrote the X he heard (Q3, 5). Method for the next paper:
+after *pas / plus / non*, wait for *mais*: the answer is after it.
+
+His French in Q12: *Le gouvernement **voudrait rendre** le métier **plus professionnel** et **attirer plus de**
+candidates.* Frames: *rendre* + noun + adjective (not *faire*), *attirer* not *attraper*, *plus de* + noun,
+*un contrat* (masc., *écrit*), *un motif*.
+
+Words, recap only (trip plan, no new card load): les congés (*poser des congés*), une fiche de paie / de salaire,
+gagner sa vie, à plein temps / à mi-temps, désormais.
 
 Frames from his own French: *ce que* + subject + verb (*je ne sais pas ce qu'est un vide-grenier*);
 *beaucoup de* + noun; *penser* + infinitive = plan to (*je pense les faire*); *proche du B2*.
