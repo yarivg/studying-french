@@ -666,6 +666,14 @@ Starter prompt for the voice session:
 |---|---|---|---|---|
 | 12-02 | 1, introducing himself (job, army, grandmother, Paris arrival) | *merci pour ta question*, *je fais les deux*, *trois ans de service obligatoire, puis trois ans de plus*, *on n'est pas obligés d'être tous pareils*, *l'auberge (de jeunesse) où je vais rester* | adjective before the noun (*trois obligatoires années*); gender (*ta question*, *la cuisine*); *rester* with *avoir* | too easy, no blocking: next ones in hard mode. Next: scenario 2, café / restaurant, rushed waiter, wrong bill |
 
+### 2026-12-02: rescue kit, cold pass 2 (`drill-rescue-2`)
+
+Page 13/20, **14/20 on merit** (11-15: 18/20). Keys widened: *vous pouvez* (res-3), *on dit gear comment* (res-9),
+*et si on allait* (res-16). Wrong first time: *un peu **plus** lentement*; *je **n'ai pas** tout compris* (wrote
+*je ne les ai tout*); *comment dire* (wrote the calque *je peux le mettre comment*); *Sérieux ?* (wrote
+*vachement*); *Grave !* (wrote *Bon !*); *et si on **allait** boire **un** verre* (imparfait after *et si*).
+React items 3/6: the casual reactions faded in two weeks without use. Second pass the day before he leaves.
+
 ### 2026-12-01: DELF TP sujet 5, CO ex 1 (vide-greniers, 1:40, once, 5 pts)
 
 **3/5**, first attempt. Q1 (organiser: *par le biais d'une association*) lost to the matching-word trap
