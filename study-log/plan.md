@@ -672,7 +672,7 @@ Page 13/20, **14/20 on merit** (11-15: 18/20). Keys widened: *vous pouvez* (res-
 *et si on allait* (res-16). Wrong first time: *un peu **plus** lentement*; *je **n'ai pas** tout compris* (wrote
 *je ne les ai tout*); *comment dire* (wrote the calque *je peux le mettre comment*); *Sérieux ?* (wrote
 *vachement*); *Grave !* (wrote *Bon !*); *et si on **allait** boire **un** verre* (imparfait after *et si*).
-React items 3/6: the casual reactions faded in two weeks without use. Second pass the day before he leaves.
+Closed 20/20 in 4 attempts. React items 3/6: the casual reactions faded in two weeks without use. Second pass the day before he leaves.
 
 ### 2026-12-01: DELF TP sujet 5, CO ex 1 (vide-greniers, 1:40, once, 5 pts)
 
