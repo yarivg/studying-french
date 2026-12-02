@@ -660,6 +660,12 @@ Starter prompt for the voice session:
 - DELF: TP sujet 5 ex 2 on 12-02, then paused until after the trip. Monthly measures move from 12-19 to
   after his return.
 
+### Voice log
+
+| day | scenario | gaps | repeated errors | note |
+|---|---|---|---|---|
+| 12-02 | 1, introducing himself (job, army, grandmother, Paris arrival) | *merci pour ta question*, *je fais les deux*, *trois ans de service obligatoire, puis trois ans de plus*, *on n'est pas obligés d'être tous pareils*, *l'auberge (de jeunesse) où je vais rester* | adjective before the noun (*trois obligatoires années*); gender (*ta question*, *la cuisine*); *rester* with *avoir* | too easy, no blocking: next ones in hard mode. Next: scenario 2, café / restaurant, rushed waiter, wrong bill |
+
 ### 2026-12-01: DELF TP sujet 5, CO ex 1 (vide-greniers, 1:40, once, 5 pts)
 
 **3/5**, first attempt. Q1 (organiser: *par le biais d'une association*) lost to the matching-word trap
