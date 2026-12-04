@@ -665,6 +665,10 @@ Starter prompt for the voice session:
 | day | scenario | gaps | repeated errors | note |
 |---|---|---|---|---|
 | 12-02 | 1, introducing himself (job, army, grandmother, Paris arrival) | *merci pour ta question*, *je fais les deux*, *trois ans de service obligatoire, puis trois ans de plus*, *on n'est pas obligés d'être tous pareils*, *l'auberge (de jeunesse) où je vais rester* | adjective before the noun (*trois obligatoires années*); gender (*ta question*, *la cuisine*); *rester* with *avoir* | too easy, no blocking: next ones in hard mode. Next: scenario 2, café / restaurant, rushed waiter, wrong bill |
+| 12-02 | language exchange role play (meeting a stranger) | *en ce moment*, *je fais du télétravail*, *je leur dirai que... avec eux*, *peut-être que je parlerai avec une ou deux personnes*, *ça s'entend* (accent) | passé composé for present / future; *je l'ai dit* for *je leur dirai*; *peut-être* + verb without *que* | held the conversation |
+| 12-03 | 2, café / bar (drinks, breakfast) + asking for advice | *j'aimerais te demander conseil*, *ce qui me manque, c'est l'aisance à l'oral*, *surmonter ce sentiment*, *trouver le mot juste me prend plus de temps que je (ne) voudrais* | extra / missing *de* (*tu voudrais d'aller*, *quel type de la bière*, *ce serait bien de faire*); gender (*le croissant*, *tu la connais*); *quand j'étais* for *quand j'ai été* | his problem in his words: finding the exact word takes too long. Wrong bill / rushed waiter not done |
+
+Recaps now come from the Claude Doc "Voice recaps" (claude.ai Project "Français" appends one section per chat; read here at each session). Backfill read 12-04 (rev 15). The chat "שאלות בצרפתית" (12-04) is not in it yet.
 
 ### 2026-12-02: rescue kit, cold pass 2 (`drill-rescue-2`)
 
