@@ -95,7 +95,14 @@ function report(){var L=[D.title];Q.forEach(function(q,i){L.push((i+1)+'. '+(st.
 function lock(){f.querySelectorAll('input').forEach(function(e){e.disabled=true});
  document.getElementById('sub').disabled=true;rb.disabled=true;pb.disabled=true;clearInterval(tm);clock.textContent='Submitted';
  document.getElementById('after').style.display='block';document.getElementById('rep').textContent=report();
- tr.style.display='block';au.controls=true;au.style.cssText='width:100%;margin:8px 0';tr.insertBefore(au,tr.children[1])}
+ tr.style.display='block';au.controls=true;au.style.cssText='width:100%;margin:8px 0';tr.insertBefore(au,tr.children[1]);
+ // python http.server ignores Range requests, so the browser cannot seek a plain URL: load the file as a blob.
+ fetch(D.audio).then(function(r){return r.blob()}).then(function(b){au.src=URL.createObjectURL(b)}).catch(function(){});
+ var sk=document.createElement('div');
+ [-10,-5,5,10].forEach(function(n){var b=document.createElement('button');b.type='button';b.className='ghost';
+  b.textContent=(n<0?'⏪ ':'')+(n>0?'+':'')+n+' s'+(n>0?' ⏩':'');
+  b.onclick=function(){au.currentTime=Math.max(0,Math.min((au.duration||0),au.currentTime+n))};sk.appendChild(b)});
+ tr.insertBefore(sk,au.nextSibling)}
 document.getElementById('sub').onclick=function(){
  var blank=Q.filter(function(q,i){return !st.a[i]}).length;
  if(blank&&!confirm(blank+' unanswered. Submit anyway?'))return;

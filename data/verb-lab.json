@@ -642,9 +642,9 @@
   {
    "v": "se méfier",
    "hook": "la méfiance ≠ la confiance",
-   "fr": "[Méfie]-toi de lui.",
-   "en": "Be wary of him.",
-   "also": "se méfier de"
+   "fr": "Je [me méfie] des gens qui promettent trop.",
+   "en": "I'm wary of people who promise too much.",
+   "also": "se méfier de qqn / qqch = not to trust; Méfie-toi ! = watch out!"
   },
   {
    "v": "se dérouler",
@@ -1411,6 +1411,34 @@
    "fr": "Je l'[estime] beaucoup.",
    "en": "I think highly of him.",
    "also": "j'estime que = I reckon that"
+  },
+  {
+   "v": "broder",
+   "hook": "broder = to embroider: add decorations to a true story",
+   "fr": "Il ne connaissait pas la réponse, alors il a [brodé].",
+   "en": "He didn't know the answer, so he made something up.",
+   "also": "broder autour de = to improvise on (a theme)"
+  },
+  {
+   "v": "se la péter",
+   "hook": "casual slang, friends only",
+   "fr": "Depuis qu'il a sa nouvelle voiture, il [se la pète].",
+   "en": "Since he got his new car, he's been showing off.",
+   "also": "Arrête de te la péter ! = stop showing off!"
+  },
+  {
+   "v": "contester",
+   "hook": "la contestation = the protest, the dispute",
+   "fr": "Il a [contesté] la décision de l'arbitre.",
+   "en": "He challenged the referee's decision.",
+   "also": "contester une amende = to dispute a fine"
+  },
+  {
+   "v": "s'effectuer",
+   "hook": "effectuer = formal faire: to carry out",
+   "fr": "Le paiement [s'effectue] en ligne.",
+   "en": "Payment is made online.",
+   "also": "effectuer un virement = to make a bank transfer"
   }
  ],
  "retire": {

@@ -97,7 +97,7 @@ Each block names: the exact URL or route, what to paste back, and the target
 When reports are in, update the relevant `study-log/` file (score row, ranked failures,
 `## Next`), or start a new log for a new drill. Banks worth keeping go in
 `study-log/<name>.bank.js`. Commit and push the `study-log/` files to main straight
-away (standing approval, logs only). Anything else still waits for `/ship`.
+away (standing approval, logs only). Anything else still waits for `/shipit`.
 
 ## Rules
 
