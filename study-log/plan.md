@@ -667,8 +667,22 @@ Starter prompt for the voice session:
 | 12-02 | 1, introducing himself (job, army, grandmother, Paris arrival) | *merci pour ta question*, *je fais les deux*, *trois ans de service obligatoire, puis trois ans de plus*, *on n'est pas obligés d'être tous pareils*, *l'auberge (de jeunesse) où je vais rester* | adjective before the noun (*trois obligatoires années*); gender (*ta question*, *la cuisine*); *rester* with *avoir* | too easy, no blocking: next ones in hard mode. Next: scenario 2, café / restaurant, rushed waiter, wrong bill |
 | 12-02 | language exchange role play (meeting a stranger) | *en ce moment*, *je fais du télétravail*, *je leur dirai que... avec eux*, *peut-être que je parlerai avec une ou deux personnes*, *ça s'entend* (accent) | passé composé for present / future; *je l'ai dit* for *je leur dirai*; *peut-être* + verb without *que* | held the conversation |
 | 12-03 | 2, café / bar (drinks, breakfast) + asking for advice | *j'aimerais te demander conseil*, *ce qui me manque, c'est l'aisance à l'oral*, *surmonter ce sentiment*, *trouver le mot juste me prend plus de temps que je (ne) voudrais* | extra / missing *de* (*tu voudrais d'aller*, *quel type de la bière*, *ce serait bien de faire*); gender (*le croissant*, *tu la connais*); *quand j'étais* for *quand j'ai été* | his problem in his words: finding the exact word takes too long. Wrong bill / rushed waiter not done |
+| 12-04 | shaving, impro class, raclette, hostel check-in | *jouer un rôle*, *relever un défi*, *une étape* (not *étage*), *prévenir qqn à l'avance* | gender (*la barbe*, *ce domaine*, *toutes les heures*); *ne... jamais* for "never been"; *tu as fait quoi hier* | heard *quatre* for *quatorze* |
+| 12-04 | placement test interview | *heureux d'être ici*, *si je vivais..., je ferais*, *ne pourrais faire qu'en France*, *faire un essai / tenter le coup* | *si* + present / future; prepositions (*heureux de*, *passionné par*, *entrer dans*) | placed B1+, trial week in B2 |
+| 12-04 | Shabbat dinner | *on n'est pas très nombreux*, *bien habillé* | *les couscous*; *j'ai préparé* for *elle a préparé*; *propre* = clean | |
+| 12-04 | 2, café in hard mode, wrong bill | *qu'est-ce que vous avez comme desserts ?*, *je vais passer*, *payer en espèces* | *de + le = du*; imparfait for a finished action; *raconter* for *parler de* | caught the 27 € / 17 € bill |
+| 12-04 | 3, station, TGV 40 min late | *s'y retrouver*, *monter dans un train*, *le quai*, *la voiture* (carriage), *une place réservée* | misheard *retard*, *quai sept*; Italian / English words | |
+| 12-04 | phone stolen, police report | *se débrouiller*, *il m'a bousculé*, *se rendre compte que*, *n'était plus sur moi*, *porter plainte* | missing article (*un iPhone*); *à moi* for the object pronoun; *encore* for *plus* | |
+| 12-05 | driving to a friend's | *il nous reçoit*, *se donner des nouvelles*, *pour que nous puissions*, *il me reste neuf minutes* | subjunctive form; *si je trouverai*; *garer* / *s'égarer* | |
+| 12-06 | night drive, Hanukkah | *comment ça s'est passé ?*, *chez mon pote*, *rentrer en voiture*, *fourré à la confiture*, *enlever les sous-titres* | passé composé for now (*j'ai conduit*); missing *chez / en*; *il ferait* for *il fera* | |
+| 12-06 | weak Le Carnet words, stories | *je voudrais qu'on parle*, *perdre le fil*, *je ne veux que dormir*, *le compte rendu* | possessive with a reflexive body part (*s'est gratté le menton*); imparfait for habit / finished action | |
+| 12-06 | Le Carnet ex 2, groups 1-2 | *expérimenté*, *l'emmener au garage*, *y aller doucement*, *payer sans contact*, *se renseigner* | prepositions (*sur la piste*, *au début*, *faire du*); tense for general preference; articles | |
+| 12-08 | ex 2 group 3 (work), free talk | *à l'ère de l'IA*, *de A à Z*, *un œil produit*, *les fonctionnalités*, *défaire sa valise*, *susceptible* | prepositions (*avec l'équipe*, *parler de*, *commencer par*); *aimer de*; *avoir hâte de* | group 4 not done |
 
-Recaps now come from the Claude Doc "Voice recaps" (claude.ai Project "Français" appends one section per chat; read here at each session). Backfill read 12-04 (rev 15). The chat "שאלות בצרפתית" (12-04) is not in it yet.
+Across the 12-04 to 12-08 recaps the same three come back: **prepositions** (*de / chez / en / sur / avec / par*),
+**tense** (passé composé or imparfait where French uses the present; *si* + future), **articles and gender**.
+
+Recaps now come from the Claude Doc "Voice recaps" (claude.ai Project "Français" appends one section per chat; read here at each session). Last read 12-09 (rev 31).
 
 ### 2026-12-02: rescue kit, cold pass 2 (`drill-rescue-2`)
 
