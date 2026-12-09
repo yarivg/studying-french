@@ -682,6 +682,11 @@ Starter prompt for the voice session:
 Across the 12-04 to 12-08 recaps the same three come back: **prepositions** (*de / chez / en / sur / avec / par*),
 **tense** (passé composé or imparfait where French uses the present; *si* + future), **articles and gender**.
 
+**2026-12-09 cards waiting (word answers in chat, 10/day cap):** être pas chaud pour, le calvaire,
+peindre (je peins, j'ai peint) / la peinture, surcoté / sous-coté, un morceau (track; manger un morceau),
+avoir du mal à + inf (*un peu **de** mal*). Gist fixed: surévalué / sous-évalué → overvalued / undervalued.
+Verb lab sentences added: broder, se la péter, contester, s'effectuer; se méfier rewritten. Due pile 521.
+
 Recaps now come from the Claude Doc "Voice recaps" (claude.ai Project "Français" appends one section per chat; read here at each session). Last read 12-09 (rev 31).
 
 ### 2026-12-02: rescue kit, cold pass 2 (`drill-rescue-2`)
