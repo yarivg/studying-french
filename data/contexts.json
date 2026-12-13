@@ -1815,6 +1815,4791 @@
    "fr": "On se voit en [fin de semaine] ?",
    "en": "Shall we meet at the end of the week?",
    "also": "le week-end = the usual word in France"
+  },
+  {
+   "v": "ancien/ne",
+   "fr": "Mon [ancien] collègue habite maintenant à Lyon.",
+   "en": "My former colleague now lives in Lyon."
+  },
+  {
+   "v": "les nouilles",
+   "fr": "Ce soir, je fais des [nouilles] sautées aux légumes.",
+   "en": "Tonight I'm making stir-fried noodles with vegetables."
+  },
+  {
+   "v": "le cri",
+   "fr": "J'ai entendu un [cri] dans la rue cette nuit.",
+   "en": "I heard a shout in the street last night."
+  },
+  {
+   "v": "en train de",
+   "fr": "Je suis [en train de] cuisiner, je te rappelle.",
+   "en": "I'm in the middle of cooking, I'll call you back."
+  },
+  {
+   "v": "se tromper",
+   "fr": "Désolé, je [me suis trompé] de numéro.",
+   "en": "Sorry, I dialled the wrong number."
+  },
+  {
+   "v": "mouillé/e",
+   "fr": "J'ai oublié mon parapluie, je suis complètement [mouillé].",
+   "en": "I forgot my umbrella, I'm completely wet."
+  },
+  {
+   "v": "mouiller",
+   "fr": "Attention, tu vas [mouiller] tes chaussures dans la flaque.",
+   "en": "Careful, you'll get your shoes wet in the puddle."
+  },
+  {
+   "v": "se lever",
+   "fr": "Demain, je dois [me lever] à six heures.",
+   "en": "Tomorrow I have to get up at six."
+  },
+  {
+   "v": "avant-hier",
+   "fr": "Je l'ai croisée [avant-hier] au supermarché.",
+   "en": "I ran into her the day before yesterday at the supermarket."
+  },
+  {
+   "v": "après-demain",
+   "fr": "On part en Andorre [après-demain].",
+   "en": "We leave for Andorra the day after tomorrow."
+  },
+  {
+   "v": "exprès",
+   "fr": "Pardon, je ne l'ai pas fait [exprès] !",
+   "en": "Sorry, I didn't do it on purpose!"
+  },
+  {
+   "v": "Ça fait",
+   "fr": "[Ça fait] trois mois que j'apprends le français tous les jours.",
+   "en": "I've been learning French every day for three months."
+  },
+  {
+   "v": "Il ne faut pas",
+   "fr": "[Il ne faut pas] traverser quand le feu est rouge.",
+   "en": "You mustn't cross when the light is red."
+  },
+  {
+   "v": "minuit",
+   "fr": "Le dernier métro passe vers [minuit] et demi.",
+   "en": "The last metro runs around half past midnight."
+  },
+  {
+   "v": "le bonbon",
+   "fr": "Ma grand-mère a toujours des [bonbons] dans son sac.",
+   "en": "My grandmother always has sweets in her bag."
+  },
+  {
+   "v": "effacer",
+   "fr": "J'ai [effacé] le message par erreur.",
+   "en": "I deleted the message by mistake."
+  },
+  {
+   "v": "autrefois",
+   "fr": "[Autrefois], ce quartier était très calme.",
+   "en": "In the old days this neighbourhood was very quiet."
+  },
+  {
+   "v": "le désir",
+   "fr": "Il a un grand [désir] de vivre à l'étranger.",
+   "en": "He has a strong desire to live abroad."
+  },
+  {
+   "v": "légèr/e",
+   "fr": "Prends une veste [légère], il fait doux aujourd'hui.",
+   "en": "Take a light jacket, it's mild today."
+  },
+  {
+   "v": "la marchande",
+   "fr": "La [marchande] de fruits m'a donné une pomme en plus.",
+   "en": "The fruit seller gave me an extra apple."
+  },
+  {
+   "v": "se blesser",
+   "fr": "Il [s'est blessé] au genou en jouant au foot.",
+   "en": "He hurt his knee playing football."
+  },
+  {
+   "v": "le poste",
+   "fr": "Elle a obtenu un [poste] de cheffe d'équipe.",
+   "en": "She got a team leader position."
+  },
+  {
+   "v": "digérer",
+   "fr": "J'ai trop mangé, j'ai du mal à [digérer].",
+   "en": "I ate too much, I'm struggling to digest."
+  },
+  {
+   "v": "le point d'exclamation",
+   "fr": "Tu mets toujours trois [points d'exclamation] dans tes messages !",
+   "en": "You always put three exclamation marks in your messages!"
+  },
+  {
+   "v": "la pêche",
+   "fr": "Mon père adore la [pêche] au bord du lac.",
+   "en": "My father loves fishing by the lake."
+  },
+  {
+   "v": "enfiler",
+   "fr": "J'[enfile] un pull et j'arrive.",
+   "en": "I'll throw on a jumper and I'm coming."
+  },
+  {
+   "v": "le chiffre",
+   "fr": "Ton code a combien de [chiffres] ?",
+   "en": "How many digits does your code have?"
+  },
+  {
+   "v": "le rapport",
+   "fr": "Je dois finir mon [rapport] avant vendredi.",
+   "en": "I have to finish my report before Friday."
+  },
+  {
+   "v": "Le couloir",
+   "fr": "Les toilettes sont au bout du [couloir].",
+   "en": "The toilets are at the end of the corridor."
+  },
+  {
+   "v": "profond",
+   "fr": "Attention, l'eau est [profonde] ici.",
+   "en": "Careful, the water is deep here."
+  },
+  {
+   "v": "malgré tout",
+   "fr": "Il pleuvait, mais on s'est bien amusés [malgré tout].",
+   "en": "It was raining, but we had fun all the same."
+  },
+  {
+   "v": "énormément",
+   "fr": "Ce voyage m'a [énormément] apporté.",
+   "en": "This trip gave me an enormous amount."
+  },
+  {
+   "v": "avoir un faible",
+   "fr": "J'[ai un faible] pour les croissants aux amandes.",
+   "en": "I have a soft spot for almond croissants."
+  },
+  {
+   "v": "être accro",
+   "fr": "Je [suis accro] à ce podcast.",
+   "en": "I'm hooked on this podcast."
+  },
+  {
+   "v": "tomber amoureux",
+   "fr": "Il est [tombé amoureux] de Paris dès le premier jour.",
+   "en": "He fell in love with Paris from the very first day."
+  },
+  {
+   "v": "la comparison",
+   "fr": "Ne fais pas la [comparaison] avec les autres.",
+   "en": "Don't compare yourself with others."
+  },
+  {
+   "v": "de moins en moins",
+   "fr": "Je fais [de moins en moins] de fautes.",
+   "en": "I'm making fewer and fewer mistakes."
+  },
+  {
+   "v": "de plus en plus",
+   "fr": "Il fait [de plus en plus] froid le soir.",
+   "en": "It's getting colder and colder in the evening."
+  },
+  {
+   "v": "se fixer",
+   "fr": "Je [me suis fixé] un objectif : parler sans hésiter.",
+   "en": "I set myself a goal: to speak without hesitating."
+  },
+  {
+   "v": "l'objectif",
+   "fr": "Mon [objectif], c'est d'atteindre le niveau B2.",
+   "en": "My goal is to reach B2 level."
+  },
+  {
+   "v": "de mieux en mieux",
+   "fr": "Ton français est [de mieux en mieux] !",
+   "en": "Your French is getting better and better!"
+  },
+  {
+   "v": "de pire en pire",
+   "fr": "La circulation est [de pire en pire] dans cette ville.",
+   "en": "The traffic in this city is getting worse and worse."
+  },
+  {
+   "v": "dans ce cas-lá",
+   "fr": "Il pleut ? [Dans ce cas-là], on reste à la maison.",
+   "en": "It's raining? In that case, we'll stay home."
+  },
+  {
+   "v": "parler en public",
+   "fr": "J'ai toujours un peu peur de [parler en public].",
+   "en": "I'm always a bit scared of speaking in public."
+  },
+  {
+   "v": "logiquement",
+   "fr": "[Logiquement], il devrait arriver vers huit heures.",
+   "en": "Logically, he should arrive around eight."
+  },
+  {
+   "v": "être en relation",
+   "fr": "Ça fait deux ans qu'ils [sont en relation].",
+   "en": "They've been in a relationship for two years."
+  },
+  {
+   "v": "être en contact",
+   "fr": "On [est] toujours [en contact] depuis le lycée.",
+   "en": "We've stayed in contact since high school."
+  },
+  {
+   "v": "être calé/e",
+   "fr": "Il [est] très [calé] en histoire.",
+   "en": "He really knows his history."
+  },
+  {
+   "v": "y connaître",
+   "fr": "Je n'[y connais] rien en voitures.",
+   "en": "I know nothing about cars."
+  },
+  {
+   "v": "détenir",
+   "fr": "C'est lui qui [détient] le record du club.",
+   "en": "He's the one who holds the club record."
+  },
+  {
+   "v": "souffler",
+   "fr": "[Souffle] les bougies, c'est ton anniversaire !",
+   "en": "Blow out the candles, it's your birthday!"
+  },
+  {
+   "v": "caresser",
+   "fr": "Tu peux [caresser] le chien, il est gentil.",
+   "en": "You can pet the dog, he's friendly."
+  },
+  {
+   "v": "la joue",
+   "fr": "En France, on se fait la bise sur les [joues].",
+   "en": "In France people kiss each other on the cheeks."
+  },
+  {
+   "v": "le front",
+   "fr": "Il a une cicatrice sur le [front].",
+   "en": "He has a scar on his forehead."
+  },
+  {
+   "v": "construire",
+   "fr": "Ils vont [construire] un nouveau stade.",
+   "en": "They're going to build a new stadium."
+  },
+  {
+   "v": "à haute voix",
+   "fr": "Lis le texte [à haute voix], s'il te plaît.",
+   "en": "Read the text out loud, please."
+  },
+  {
+   "v": "siffler",
+   "fr": "L'arbitre a [sifflé] la fin du match.",
+   "en": "The referee blew the final whistle."
+  },
+  {
+   "v": "le salon",
+   "fr": "On regarde le film dans le [salon] ?",
+   "en": "Shall we watch the film in the living room?"
+  },
+  {
+   "v": "réveillé/e",
+   "fr": "Tu es déjà [réveillé] ? Il est cinq heures !",
+   "en": "You're already awake? It's five o'clock!"
+  },
+  {
+   "v": "permettre",
+   "fr": "Mon travail me [permet] de voyager.",
+   "en": "My job allows me to travel."
+  },
+  {
+   "v": "le dommage",
+   "fr": "C'est [dommage] que tu ne puisses pas venir.",
+   "en": "It's a shame you can't come."
+  },
+  {
+   "v": "la faute",
+   "fr": "Ce n'est pas ma [faute] si le train est en retard !",
+   "en": "It's not my fault the train is late!"
+  },
+  {
+   "v": "À moins que",
+   "fr": "On sort ce soir, [à moins que] tu sois fatigué.",
+   "en": "We'll go out tonight, unless you're tired."
+  },
+  {
+   "v": "l'hôtel",
+   "fr": "Notre [hôtel] est juste à côté de la gare.",
+   "en": "Our hotel is right next to the station."
+  },
+  {
+   "v": "d'autre part",
+   "fr": "C'est cher et, [d'autre part], c'est loin.",
+   "en": "It's expensive and, on the other hand, it's far."
+  },
+  {
+   "v": "minuscule",
+   "fr": "L'appartement est [minuscule], mais très bien placé.",
+   "en": "The flat is tiny but very well located."
+  },
+  {
+   "v": "bon marché",
+   "fr": "Ce petit resto est [bon marché] et délicieux.",
+   "en": "This little restaurant is cheap and delicious."
+  },
+  {
+   "v": "déménager",
+   "fr": "On [déménage] à Belleville le mois prochain.",
+   "en": "We're moving to Belleville next month."
+  },
+  {
+   "v": "le genou",
+   "fr": "Je me suis fait mal au [genou] en courant.",
+   "en": "I hurt my knee running."
+  },
+  {
+   "v": "avoir la chance",
+   "fr": "J'[ai la chance] d'avoir une grand-mère qui parle français.",
+   "en": "I'm lucky to have a grandmother who speaks French."
+  },
+  {
+   "v": "geler",
+   "fr": "Il va [geler] cette nuit, couvre-toi bien.",
+   "en": "It's going to freeze tonight, wrap up well."
+  },
+  {
+   "v": "refroidir",
+   "fr": "Laisse le gâteau [refroidir] avant de le couper.",
+   "en": "Let the cake cool down before you cut it."
+  },
+  {
+   "v": "réchauffer",
+   "fr": "Je vais [réchauffer] la soupe au micro-ondes.",
+   "en": "I'll warm the soup up in the microwave."
+  },
+  {
+   "v": "le brouillard",
+   "fr": "Avec ce [brouillard], on ne voit rien sur la route.",
+   "en": "With this fog you can't see anything on the road."
+  },
+  {
+   "v": "les échecs",
+   "fr": "Mon grand-père m'a appris à jouer aux [échecs].",
+   "en": "My grandfather taught me to play chess."
+  },
+  {
+   "v": "la publicité",
+   "fr": "Il y a trop de [publicité] dans le métro.",
+   "en": "There's too much advertising in the metro."
+  },
+  {
+   "v": "la tranche",
+   "fr": "Tu veux une [tranche] de pain ?",
+   "en": "Do you want a slice of bread?"
+  },
+  {
+   "v": "renoncer",
+   "fr": "Il ne faut jamais [renoncer] à ses rêves.",
+   "en": "You should never give up on your dreams."
+  },
+  {
+   "v": "mi-chemin",
+   "fr": "On se retrouve à [mi-chemin] entre chez toi et chez moi ?",
+   "en": "Shall we meet halfway between your place and mine?"
+  },
+  {
+   "v": "une étiquette",
+   "fr": "Regarde le prix sur l'[étiquette].",
+   "en": "Look at the price on the label."
+  },
+  {
+   "v": "le prénom",
+   "fr": "Ton [prénom], ça s'écrit comment ?",
+   "en": "How do you spell your first name?"
+  },
+  {
+   "v": "étroit/e",
+   "fr": "Les rues du Marais sont très [étroites].",
+   "en": "The streets of the Marais are very narrow."
+  },
+  {
+   "v": "le pas",
+   "fr": "Le bureau est à deux [pas] du métro.",
+   "en": "The office is a stone's throw from the metro."
+  },
+  {
+   "v": "le neveu",
+   "fr": "Mon [neveu] a trois ans et il parle déjà beaucoup.",
+   "en": "My nephew is three and already talks a lot."
+  },
+  {
+   "v": "la nièce",
+   "fr": "J'ai acheté un cadeau pour ma [nièce].",
+   "en": "I bought a present for my niece."
+  },
+  {
+   "v": "paraître",
+   "fr": "Ça [paraît] facile, mais c'est compliqué.",
+   "en": "It seems easy, but it's complicated."
+  },
+  {
+   "v": "le coussin",
+   "fr": "Mets un [coussin] derrière ton dos.",
+   "en": "Put a cushion behind your back."
+  },
+  {
+   "v": "copier",
+   "fr": "Arrête de [copier] tout ce que je fais !",
+   "en": "Stop copying everything I do!"
+  },
+  {
+   "v": "le piège",
+   "fr": "Attention, cette question est un [piège].",
+   "en": "Careful, this question is a trap."
+  },
+  {
+   "v": "séparer",
+   "fr": "On a dû [séparer] les deux chiens.",
+   "en": "We had to separate the two dogs."
+  },
+  {
+   "v": "le siècle",
+   "fr": "Cette église date du douzième [siècle].",
+   "en": "This church dates from the twelfth century."
+  },
+  {
+   "v": "la poignée de main",
+   "fr": "Il a une [poignée de main] très ferme.",
+   "en": "He has a very firm handshake."
+  },
+  {
+   "v": "le dossier",
+   "fr": "J'ai mis tous les documents dans ce [dossier].",
+   "en": "I put all the documents in this folder."
+  },
+  {
+   "v": "désagréable",
+   "fr": "Le serveur était vraiment [désagréable].",
+   "en": "The waiter was really unpleasant."
+  },
+  {
+   "v": "C'est toujours ça de gagné",
+   "fr": "Le train a dix minutes de retard, pas une heure : [c'est toujours ça de gagné].",
+   "en": "The train is ten minutes late, not an hour: better than nothing."
+  },
+  {
+   "v": "le logement",
+   "fr": "Trouver un [logement] à Paris, c'est la galère.",
+   "en": "Finding a place to live in Paris is a nightmare."
+  },
+  {
+   "v": "les impôts",
+   "fr": "En France, on paie ses [impôts] en ligne.",
+   "en": "In France you pay your taxes online."
+  },
+  {
+   "v": "le juge",
+   "fr": "Le [juge] a rendu sa décision ce matin.",
+   "en": "The judge gave his decision this morning."
+  },
+  {
+   "v": "être au courant",
+   "fr": "Tu [es au courant] ? Le cours est annulé.",
+   "en": "Have you heard? The class is cancelled."
+  },
+  {
+   "v": "la colère",
+   "fr": "Il est parti en [colère] sans dire au revoir.",
+   "en": "He left in anger without saying goodbye."
+  },
+  {
+   "v": "Le cadenas",
+   "fr": "J'ai mis un [cadenas] sur mon casier à l'auberge.",
+   "en": "I put a padlock on my locker at the hostel."
+  },
+  {
+   "v": "Le fantôme",
+   "fr": "Les enfants disent qu'il y a un [fantôme] dans le grenier.",
+   "en": "The kids say there's a ghost in the attic."
+  },
+  {
+   "v": "Le marteau",
+   "fr": "Passe-moi le [marteau], je vais accrocher le tableau.",
+   "en": "Pass me the hammer, I'll hang the picture."
+  },
+  {
+   "v": "La tache (without ^)",
+   "fr": "J'ai fait une [tache] de vin sur ma chemise.",
+   "en": "I got a wine stain on my shirt."
+  },
+  {
+   "v": "La cible",
+   "fr": "Les jeunes sont la [cible] de cette pub.",
+   "en": "Young people are the target of this ad."
+  },
+  {
+   "v": "Une ancre",
+   "fr": "Le bateau a jeté l'[ancre] près de la plage.",
+   "en": "The boat dropped anchor near the beach."
+  },
+  {
+   "v": "Le bibron",
+   "fr": "Elle prépare le [biberon] du bébé.",
+   "en": "She's preparing the baby's bottle."
+  },
+  {
+   "v": "Les ciseaux",
+   "fr": "Tu as des [ciseaux] pour ouvrir ce paquet ?",
+   "en": "Do you have scissors to open this package?"
+  },
+  {
+   "v": "couramment",
+   "fr": "Elle parle [couramment] trois langues.",
+   "en": "She speaks three languages fluently."
+  },
+  {
+   "v": "Agacer",
+   "fr": "Ça m'[agace] quand les gens parlent fort au téléphone.",
+   "en": "It annoys me when people talk loudly on the phone."
+  },
+  {
+   "v": "avoir envie de + infinitive",
+   "fr": "J'[ai envie de] manger une crêpe.",
+   "en": "I feel like eating a crêpe."
+  },
+  {
+   "v": "racheter",
+   "fr": "J'ai perdu mon chargeur, je dois en [racheter] un.",
+   "en": "I lost my charger, I have to buy another one."
+  },
+  {
+   "v": "emporter",
+   "fr": "Sur place ou à [emporter] ?",
+   "en": "Eat in or take away?"
+  },
+  {
+   "v": "ailleurs",
+   "fr": "Ce café est plein, on va [ailleurs] ?",
+   "en": "This café is full, shall we go somewhere else?"
+  },
+  {
+   "v": "un infini",
+   "fr": "On pourrait en parler à l'[infini].",
+   "en": "We could talk about it endlessly."
+  },
+  {
+   "v": "le remords",
+   "fr": "Il a des [remords] de ne pas l'avoir appelée.",
+   "en": "He feels remorse for not calling her."
+  },
+  {
+   "v": "tel",
+   "fr": "Je n'ai jamais vu un [tel] embouteillage.",
+   "en": "I've never seen such a traffic jam."
+  },
+  {
+   "v": "brillant/e",
+   "fr": "C'est une idée [brillante] !",
+   "en": "That's a brilliant idea!"
+  },
+  {
+   "v": "étinceler",
+   "fr": "La tour Eiffel [étincelle] toutes les heures le soir.",
+   "en": "The Eiffel Tower sparkles every hour in the evening."
+  },
+  {
+   "v": "garer",
+   "fr": "C'est impossible de se [garer] dans ce quartier.",
+   "en": "It's impossible to park in this neighbourhood."
+  },
+  {
+   "v": "doucement",
+   "fr": "Parle plus [doucement], le bébé dort.",
+   "en": "Speak more softly, the baby's sleeping."
+  },
+  {
+   "v": "la chèvre",
+   "fr": "J'adore le fromage de [chèvre].",
+   "en": "I love goat's cheese."
+  },
+  {
+   "v": "maigre",
+   "fr": "Il est très [maigre], il devrait manger plus.",
+   "en": "He's very skinny, he should eat more."
+  },
+  {
+   "v": "la honte",
+   "fr": "Quelle [honte], j'ai oublié son prénom !",
+   "en": "How embarrassing, I forgot her name!"
+  },
+  {
+   "v": "la corde",
+   "fr": "Ils ont attaché le vélo avec une [corde].",
+   "en": "They tied the bike with a rope."
+  },
+  {
+   "v": "Un âne",
+   "fr": "Il est têtu comme un [âne].",
+   "en": "He's as stubborn as a mule."
+  },
+  {
+   "v": "déguster",
+   "fr": "On a [dégusté] des vins de Bourgogne.",
+   "en": "We tasted wines from Burgundy."
+  },
+  {
+   "v": "par avance",
+   "fr": "Merci [par avance] pour votre aide.",
+   "en": "Thank you in advance for your help."
+  },
+  {
+   "v": "oser",
+   "fr": "Je n'[ose] pas lui demander son numéro.",
+   "en": "I don't dare ask for her number."
+  },
+  {
+   "v": "la ceinture",
+   "fr": "Attache ta [ceinture], on démarre.",
+   "en": "Fasten your seatbelt, we're leaving."
+  },
+  {
+   "v": "faire un câlin",
+   "fr": "Viens me [faire un câlin] !",
+   "en": "Come and give me a hug!"
+  },
+  {
+   "v": "baiser (verb)",
+   "fr": "Attention : « [baiser] » comme verbe est vulgaire, on dit « embrasser » pour un bisou.",
+   "en": "Careful: \"baiser\" as a verb is vulgar; for a kiss say \"embrasser\"."
+  },
+  {
+   "v": "verser",
+   "fr": "Tu peux me [verser] un verre d'eau ?",
+   "en": "Can you pour me a glass of water?"
+  },
+  {
+   "v": "bouillant/e",
+   "fr": "Attention, le thé est [bouillant].",
+   "en": "Careful, the tea is boiling hot."
+  },
+  {
+   "v": "enterrer",
+   "fr": "Le chien a [enterré] son os dans le jardin.",
+   "en": "The dog buried its bone in the garden."
+  },
+  {
+   "v": "patiemment",
+   "fr": "Elle a attendu [patiemment] son tour.",
+   "en": "She waited patiently for her turn."
+  },
+  {
+   "v": "sensible",
+   "fr": "Il est très [sensible], il pleure devant les films.",
+   "en": "He's very sensitive, he cries at films."
+  },
+  {
+   "v": "tacler",
+   "fr": "Le défenseur l'a [taclé] juste avant le but.",
+   "en": "The defender tackled him just before the goal."
+  },
+  {
+   "v": "garder contact",
+   "fr": "On s'est promis de [garder contact].",
+   "en": "We promised to keep in touch."
+  },
+  {
+   "v": "la dette",
+   "fr": "Il a enfin remboursé sa [dette].",
+   "en": "He finally paid off his debt."
+  },
+  {
+   "v": "solitaire",
+   "fr": "Mon chat est très [solitaire].",
+   "en": "My cat is very much a loner."
+  },
+  {
+   "v": "la tempête",
+   "fr": "La [tempête] a fait tomber des arbres.",
+   "en": "The storm brought trees down."
+  },
+  {
+   "v": "Un orage",
+   "fr": "Il y a eu un gros [orage] cette nuit.",
+   "en": "There was a big thunderstorm last night."
+  },
+  {
+   "v": "le micro",
+   "fr": "Le [micro] ne marche pas, on ne t'entend pas.",
+   "en": "The mic isn't working, we can't hear you."
+  },
+  {
+   "v": "la galère",
+   "fr": "Trouver un taxi à cette heure-ci, c'est la [galère].",
+   "en": "Finding a taxi at this time is a real pain."
+  },
+  {
+   "v": "un échec",
+   "fr": "Cet [échec] m'a beaucoup appris.",
+   "en": "That failure taught me a lot."
+  },
+  {
+   "v": "remonter en selle",
+   "fr": "Après sa chute, il a vite [remonté en selle].",
+   "en": "After his fall, he quickly got back on the horse."
+  },
+  {
+   "v": "le stade",
+   "fr": "On va au [stade] voir le PSG ce soir.",
+   "en": "We're going to the stadium to see PSG tonight."
+  },
+  {
+   "v": "enregistrer",
+   "fr": "J'[enregistre] mes séances de français pour les réécouter.",
+   "en": "I record my French sessions to listen to them again."
+  },
+  {
+   "v": "un adversaire",
+   "fr": "Notre [adversaire] de ce soir est très fort.",
+   "en": "Tonight's opponent is very strong."
+  },
+  {
+   "v": "puisque",
+   "fr": "[Puisque] tu es là, aide-moi à porter ça.",
+   "en": "Since you're here, help me carry this."
+  },
+  {
+   "v": "la reco",
+   "fr": "Merci pour la [reco], le resto était top !",
+   "en": "Thanks for the recommendation, the restaurant was great!"
+  },
+  {
+   "v": "et cetera",
+   "fr": "Il faut du pain, du lait, des œufs, [et cetera].",
+   "en": "We need bread, milk, eggs, etc."
+  },
+  {
+   "v": "pas mal de",
+   "fr": "Il y a [pas mal de] monde ce soir.",
+   "en": "There are quite a lot of people tonight."
+  },
+  {
+   "v": "le discours",
+   "fr": "Le maire a fait un long [discours].",
+   "en": "The mayor gave a long speech."
+  },
+  {
+   "v": "sans cesse",
+   "fr": "Le téléphone sonne [sans cesse] aujourd'hui.",
+   "en": "The phone has been ringing constantly today."
+  },
+  {
+   "v": "le collier",
+   "fr": "Elle porte le [collier] de sa grand-mère.",
+   "en": "She's wearing her grandmother's necklace."
+  },
+  {
+   "v": "une assurance",
+   "fr": "Tu as pris une [assurance] pour le ski ?",
+   "en": "Did you take out insurance for skiing?"
+  },
+  {
+   "v": "handicapé/e",
+   "fr": "Cette place est réservée aux personnes [handicapées].",
+   "en": "This seat is reserved for disabled people."
+  },
+  {
+   "v": "le débat",
+   "fr": "Le [débat] à la télé était très animé.",
+   "en": "The TV debate was very heated."
+  },
+  {
+   "v": "la diversité",
+   "fr": "J'aime la [diversité] de ce quartier.",
+   "en": "I love the diversity of this neighbourhood."
+  },
+  {
+   "v": "la concurrence",
+   "fr": "Il y a beaucoup de [concurrence] entre les start-up.",
+   "en": "There's a lot of competition between start-ups."
+  },
+  {
+   "v": "une dizaine",
+   "fr": "On était une [dizaine] au dîner.",
+   "en": "There were about ten of us at dinner."
+  },
+  {
+   "v": "gérer",
+   "fr": "Ne t'inquiète pas, je [gère] !",
+   "en": "Don't worry, I've got it under control!"
+  },
+  {
+   "v": "le contenu",
+   "fr": "Le [contenu] de cette formation est excellent.",
+   "en": "The content of this course is excellent."
+  },
+  {
+   "v": "la mairie",
+   "fr": "Ils se sont mariés à la [mairie] du 11e.",
+   "en": "They got married at the town hall of the 11th."
+  },
+  {
+   "v": "forcément",
+   "fr": "Ce n'est pas [forcément] plus cher à Paris.",
+   "en": "It's not necessarily more expensive in Paris."
+  },
+  {
+   "v": "le réseau",
+   "fr": "Je n'ai pas de [réseau] dans le métro.",
+   "en": "I have no signal in the metro."
+  },
+  {
+   "v": "le fumoir",
+   "fr": "Il fume la viande dans un [fumoir] pendant des heures.",
+   "en": "He smokes the meat in a smoker for hours."
+  },
+  {
+   "v": "moche",
+   "fr": "Il est [moche], ce pull, non ?",
+   "en": "That jumper is ugly, isn't it?"
+  },
+  {
+   "v": "nulle part",
+   "fr": "Je ne trouve mes clés [nulle part].",
+   "en": "I can't find my keys anywhere."
+  },
+  {
+   "v": "par rapport à",
+   "fr": "[Par rapport à] Tel-Aviv, Paris est plus froid.",
+   "en": "Compared to Tel Aviv, Paris is colder."
+  },
+  {
+   "v": "la chaîne",
+   "fr": "Elle a une [chaîne] YouTube sur la cuisine.",
+   "en": "She has a YouTube channel about cooking."
+  },
+  {
+   "v": "rabat-joie",
+   "fr": "Allez, ne sois pas [rabat-joie], viens danser !",
+   "en": "Come on, don't be a killjoy, come and dance!"
+  },
+  {
+   "v": "la conscience",
+   "fr": "J'ai la [conscience] tranquille.",
+   "en": "My conscience is clear."
+  },
+  {
+   "v": "envisager",
+   "fr": "J'[envisage] de rester plus longtemps à Paris.",
+   "en": "I'm considering staying longer in Paris."
+  },
+  {
+   "v": "la confinace",
+   "fr": "Il faut avoir [confiance] en soi.",
+   "en": "You have to have confidence in yourself."
+  },
+  {
+   "v": "natif/native",
+   "fr": "Mon prof est un [natif] de Marseille.",
+   "en": "My teacher is a native of Marseille."
+  },
+  {
+   "v": "notamment",
+   "fr": "J'aime les sports d'hiver, [notamment] le snowboard.",
+   "en": "I like winter sports, especially snowboarding."
+  },
+  {
+   "v": "il vaut mieux + infinitive",
+   "fr": "[Il vaut mieux] réserver à l'avance.",
+   "en": "It's better to book in advance."
+  },
+  {
+   "v": "ça ne sert à rien",
+   "fr": "[Ça ne sert à rien] de s'énerver.",
+   "en": "There's no point getting angry."
+  },
+  {
+   "v": "le peuple",
+   "fr": "Le [peuple] est descendu dans la rue.",
+   "en": "The people took to the streets."
+  },
+  {
+   "v": "malpoli/e",
+   "fr": "C'est [malpoli] de parler la bouche pleine.",
+   "en": "It's rude to talk with your mouth full."
+  },
+  {
+   "v": "séduire",
+   "fr": "Il essaie de la [séduire] avec ses blagues.",
+   "en": "He's trying to charm her with his jokes."
+  },
+  {
+   "v": "une ère",
+   "fr": "On vit dans l'[ère] du numérique.",
+   "en": "We live in the digital era."
+  },
+  {
+   "v": "la banlieue",
+   "fr": "Il habite en [banlieue], à trente minutes de Paris.",
+   "en": "He lives in the suburbs, thirty minutes from Paris."
+  },
+  {
+   "v": "locateur/e",
+   "fr": "Mon [locateur] vit au Canada.",
+   "en": "My landlord lives in Canada."
+  },
+  {
+   "v": "propriétaire",
+   "fr": "Le [propriétaire] passe récupérer les clés demain.",
+   "en": "The owner is coming to pick up the keys tomorrow."
+  },
+  {
+   "v": "le tapis",
+   "fr": "Enlève tes chaussures, c'est un [tapis] neuf.",
+   "en": "Take off your shoes, it's a new rug."
+  },
+  {
+   "v": "avoir un rapport avec",
+   "fr": "Ça n'[a] aucun [rapport avec] notre discussion.",
+   "en": "That has nothing to do with our discussion."
+  },
+  {
+   "v": "rien à voir",
+   "fr": "Ça n'a [rien à voir] !",
+   "en": "That's got nothing to do with it!"
+  },
+  {
+   "v": "le taux",
+   "fr": "Le [taux] de chômage a baissé cette année.",
+   "en": "The unemployment rate fell this year."
+  },
+  {
+   "v": "quasiment",
+   "fr": "J'ai [quasiment] fini mon travail.",
+   "en": "I've almost finished my work."
+  },
+  {
+   "v": "la priorité",
+   "fr": "Ma [priorité], c'est de parler couramment.",
+   "en": "My priority is to speak fluently."
+  },
+  {
+   "v": "du jour au lendemain",
+   "fr": "Il a tout quitté [du jour au lendemain].",
+   "en": "He left everything overnight."
+  },
+  {
+   "v": "la camionnette",
+   "fr": "On a loué une [camionnette] pour le déménagement.",
+   "en": "We rented a van for the move."
+  },
+  {
+   "v": "barrer",
+   "fr": "La police a [barré] la rue à cause de la manif.",
+   "en": "The police blocked off the street because of the protest."
+  },
+  {
+   "v": "le demi-tour",
+   "fr": "On s'est trompés de route, fais [demi-tour].",
+   "en": "We took the wrong road, make a U-turn."
+  },
+  {
+   "v": "la retraite",
+   "fr": "Mon père part à la [retraite] l'année prochaine.",
+   "en": "My father retires next year."
+  },
+  {
+   "v": "détailler",
+   "fr": "Tu peux [détailler] ton plan ?",
+   "en": "Can you explain your plan in detail?"
+  },
+  {
+   "v": "le plaisir",
+   "fr": "Avec [plaisir] !",
+   "en": "With pleasure!"
+  },
+  {
+   "v": "la canicule",
+   "fr": "Pendant la [canicule], le métro était insupportable.",
+   "en": "During the heatwave the metro was unbearable."
+  },
+  {
+   "v": "le permis",
+   "fr": "J'ai passé mon [permis] à dix-huit ans.",
+   "en": "I got my driving licence at eighteen."
+  },
+  {
+   "v": "être à deux doigts de + infinitive",
+   "fr": "J'[étais à deux doigts de] rater mon avion.",
+   "en": "I was this close to missing my flight."
+  },
+  {
+   "v": "crever",
+   "fr": "Je [crève] de faim, on mange ?",
+   "en": "I'm starving, shall we eat?"
+  },
+  {
+   "v": "faire gaffe",
+   "fr": "[Fais gaffe], le sol est glissant.",
+   "en": "Watch out, the floor is slippery."
+  },
+  {
+   "v": "l'humidité",
+   "fr": "Avec l'[humidité], mes cheveux frisent.",
+   "en": "With the humidity my hair goes frizzy."
+  },
+  {
+   "v": "klaxonner",
+   "fr": "Arrête de [klaxonner], ça ne sert à rien !",
+   "en": "Stop honking, it's pointless!"
+  },
+  {
+   "v": "soulager",
+   "fr": "Ce médicament va te [soulager].",
+   "en": "This medicine will relieve you."
+  },
+  {
+   "v": "suer",
+   "fr": "Je [sue] à grosses gouttes dans ce métro.",
+   "en": "I'm sweating buckets in this metro."
+  },
+  {
+   "v": "transpirer",
+   "fr": "J'ai beaucoup [transpiré] pendant le match.",
+   "en": "I sweated a lot during the match."
+  },
+  {
+   "v": "identifier",
+   "fr": "La police n'a pas encore [identifié] le voleur.",
+   "en": "The police haven't identified the thief yet."
+  },
+  {
+   "v": "saluer",
+   "fr": "[Salue] ta grand-mère de ma part !",
+   "en": "Say hello to your grandmother for me!"
+  },
+  {
+   "v": "vouvoyer",
+   "fr": "Au travail, je [vouvoie] mon directeur.",
+   "en": "At work I use \"vous\" with my director."
+  },
+  {
+   "v": "le cercle vicieux",
+   "fr": "Moins je dors, plus je bois de café : c'est un [cercle vicieux].",
+   "en": "The less I sleep, the more coffee I drink: it's a vicious circle."
+  },
+  {
+   "v": "subir",
+   "fr": "Les habitants [subissent] le bruit des travaux.",
+   "en": "The residents put up with the noise of the roadworks."
+  },
+  {
+   "v": "le bienfait",
+   "fr": "Je sens les [bienfaits] du sport sur mon moral.",
+   "en": "I feel the benefits of exercise on my mood."
+  },
+  {
+   "v": "coller",
+   "fr": "J'ai [collé] une photo sur mon frigo.",
+   "en": "I stuck a photo on my fridge."
+  },
+  {
+   "v": "accumuler",
+   "fr": "J'ai [accumulé] beaucoup de fatigue cette semaine.",
+   "en": "I've built up a lot of tiredness this week."
+  },
+  {
+   "v": "hilarant/e",
+   "fr": "Le spectacle d'impro était [hilarant].",
+   "en": "The impro show was hilarious."
+  },
+  {
+   "v": "entraîner",
+   "fr": "Il [entraîne] l'équipe de foot des enfants.",
+   "en": "He coaches the kids' football team."
+  },
+  {
+   "v": "bête",
+   "fr": "C'est [bête], j'ai raté le bus de deux minutes.",
+   "en": "How silly, I missed the bus by two minutes."
+  },
+  {
+   "v": "le papillon",
+   "fr": "Un [papillon] s'est posé sur ma main.",
+   "en": "A butterfly landed on my hand."
+  },
+  {
+   "v": "faux/fausse",
+   "fr": "C'est [faux], je n'ai jamais dit ça !",
+   "en": "That's not true, I never said that!"
+  },
+  {
+   "v": "match nul",
+   "fr": "Le match s'est terminé sur un [match nul], un partout.",
+   "en": "The match ended in a draw, one all."
+  },
+  {
+   "v": "entraîneur/e",
+   "fr": "L'[entraîneur] a changé de stratégie à la mi-temps.",
+   "en": "The coach changed strategy at half-time."
+  },
+  {
+   "v": "le clin d’œil",
+   "fr": "Elle m'a fait un [clin d'œil] en partant.",
+   "en": "She gave me a wink as she left."
+  },
+  {
+   "v": "le bâtiment",
+   "fr": "Le bureau est dans le [bâtiment] B.",
+   "en": "The office is in building B."
+  },
+  {
+   "v": "le vaccin",
+   "fr": "Tu as fait ton [vaccin] contre la grippe ?",
+   "en": "Have you had your flu jab?"
+  },
+  {
+   "v": "un honneur",
+   "fr": "C'est un [honneur] de vous rencontrer.",
+   "en": "It's an honour to meet you."
+  },
+  {
+   "v": "la veine",
+   "fr": "L'infirmière cherche une [veine] pour la prise de sang.",
+   "en": "The nurse is looking for a vein for the blood test."
+  },
+  {
+   "v": "la centaine",
+   "fr": "Une [centaine] de personnes attendaient devant le musée.",
+   "en": "About a hundred people were waiting outside the museum."
+  },
+  {
+   "v": "le cours",
+   "fr": "J'ai un [cours] de français à dix heures.",
+   "en": "I have a French class at ten."
+  },
+  {
+   "v": "faire le ménage",
+   "fr": "Le samedi matin, je [fais le ménage].",
+   "en": "On Saturday mornings I do the housework."
+  },
+  {
+   "v": "l'argot",
+   "fr": "« Bouffer », c'est de l'[argot] pour « manger ».",
+   "en": "\"Bouffer\" is slang for \"to eat\"."
+  },
+  {
+   "v": "extraire",
+   "fr": "Le dentiste a dû [extraire] ma dent de sagesse.",
+   "en": "The dentist had to pull out my wisdom tooth."
+  },
+  {
+   "v": "un abus",
+   "fr": "C'est un [abus] de pouvoir.",
+   "en": "It's an abuse of power."
+  },
+  {
+   "v": "la fumée",
+   "fr": "Il y avait de la [fumée] partout dans la cuisine.",
+   "en": "There was smoke all over the kitchen."
+  },
+  {
+   "v": "un hebdomadaire",
+   "fr": "Il lit un [hebdomadaire] politique chaque lundi.",
+   "en": "He reads a political weekly every Monday."
+  },
+  {
+   "v": "le sommet",
+   "fr": "On est arrivés au [sommet] après trois heures de marche.",
+   "en": "We reached the summit after a three-hour walk."
+  },
+  {
+   "v": "coûteux/coûteuse",
+   "fr": "Ce projet est trop [coûteux] pour la mairie.",
+   "en": "This project is too costly for the town hall."
+  },
+  {
+   "v": "enseigner",
+   "fr": "Elle [enseigne] l'anglais dans un collège.",
+   "en": "She teaches English at a secondary school."
+  },
+  {
+   "v": "la preuve",
+   "fr": "Tu as une [preuve] de ce que tu dis ?",
+   "en": "Do you have proof of what you're saying?"
+  },
+  {
+   "v": "dominer",
+   "fr": "Le PSG a [dominé] tout le match.",
+   "en": "PSG dominated the whole match."
+  },
+  {
+   "v": "le domaine",
+   "fr": "Il travaille dans le [domaine] de l'IA.",
+   "en": "He works in the field of AI."
+  },
+  {
+   "v": "l'avenir",
+   "fr": "Personne ne sait ce que l'[avenir] nous réserve.",
+   "en": "Nobody knows what the future holds for us."
+  },
+  {
+   "v": "à l'avenir",
+   "fr": "[À l'avenir], préviens-moi si tu es en retard.",
+   "en": "In future, let me know if you're late."
+  },
+  {
+   "v": "l'actu",
+   "fr": "Tu as vu l'[actu] ce matin ?",
+   "en": "Did you see the news this morning?"
+  },
+  {
+   "v": "avoir du sens",
+   "fr": "Ce que tu dis [a du sens].",
+   "en": "What you're saying makes sense."
+  },
+  {
+   "v": "con/ne",
+   "fr": "Je me sens [con], j'ai oublié mon portefeuille.",
+   "en": "I feel stupid, I forgot my wallet."
+  },
+  {
+   "v": "s'autoriser",
+   "fr": "Ce week-end, je [m'autorise] une grasse matinée.",
+   "en": "This weekend I'm allowing myself a lie-in."
+  },
+  {
+   "v": "vachement",
+   "fr": "Il fait [vachement] froid aujourd'hui !",
+   "en": "It's really cold today!"
+  },
+  {
+   "v": "ludique",
+   "fr": "Cette appli rend l'apprentissage [ludique].",
+   "en": "This app makes learning fun."
+  },
+  {
+   "v": "faire pipi dans un violon",
+   "fr": "Lui expliquer encore, c'est comme [faire pipi dans un violon].",
+   "en": "Explaining it to him again is completely pointless."
+  },
+  {
+   "v": "le blocus",
+   "fr": "Le [blocus] a duré plusieurs mois.",
+   "en": "The blockade lasted several months."
+  },
+  {
+   "v": "rien que",
+   "fr": "[Rien que] d'y penser, j'ai faim.",
+   "en": "Just thinking about it makes me hungry."
+  },
+  {
+   "v": "camper",
+   "fr": "Cet été, on va [camper] au bord de la mer.",
+   "en": "This summer we're going camping by the sea."
+  },
+  {
+   "v": "'fin",
+   "fr": "C'était sympa, ['fin], un peu long quand même.",
+   "en": "It was nice, well, a bit long though."
+  },
+  {
+   "v": "une question bateau",
+   "fr": "« Tu fais quoi dans la vie ? », c'est une [question bateau].",
+   "en": "\"What do you do?\" is a stock question."
+  },
+  {
+   "v": "la cata",
+   "fr": "J'ai perdu mon passeport, c'est la [cata] !",
+   "en": "I lost my passport, it's a disaster!"
+  },
+  {
+   "v": "n'avoir rien à voir avec",
+   "fr": "Ce film [n'a rien à voir avec] le livre.",
+   "en": "This film has nothing to do with the book."
+  },
+  {
+   "v": "le moyen",
+   "fr": "Le vélo, c'est le meilleur [moyen] de visiter Paris.",
+   "en": "Cycling is the best way to visit Paris."
+  },
+  {
+   "v": "la médaille",
+   "fr": "Il a gagné une [médaille] d'or aux Jeux.",
+   "en": "He won a gold medal at the Games."
+  },
+  {
+   "v": "le revers",
+   "fr": "C'est le [revers] de la médaille.",
+   "en": "That's the other side of the coin."
+  },
+  {
+   "v": "au fur et à mesure des années",
+   "fr": "[Au fur et à mesure des années], on devient plus patient.",
+   "en": "As the years go by, you become more patient."
+  },
+  {
+   "v": "gérable",
+   "fr": "Le stress est [gérable] si on s'organise.",
+   "en": "Stress is manageable if you get organised."
+  },
+  {
+   "v": "un entourage",
+   "fr": "Mon [entourage] me soutient beaucoup.",
+   "en": "The people around me support me a lot."
+  },
+  {
+   "v": "la solitude",
+   "fr": "Parfois, la [solitude] me fait du bien.",
+   "en": "Sometimes solitude does me good."
+  },
+  {
+   "v": "un coup de main",
+   "fr": "Tu peux me donner un [coup de main] pour porter le canapé ?",
+   "en": "Can you give me a hand carrying the sofa?"
+  },
+  {
+   "v": "le crâne",
+   "fr": "Il s'est rasé le [crâne].",
+   "en": "He shaved his head."
+  },
+  {
+   "v": "obséder",
+   "fr": "Cette chanson m'[obsède] depuis hier.",
+   "en": "I've been obsessed with this song since yesterday."
+  },
+  {
+   "v": "raccourcir",
+   "fr": "Les jours [raccourcissent] en hiver.",
+   "en": "The days get shorter in winter."
+  },
+  {
+   "v": "divers/e",
+   "fr": "On a parlé de sujets [divers].",
+   "en": "We talked about various subjects."
+  },
+  {
+   "v": "fasciner",
+   "fr": "Les vieilles rues de Paris me [fascinent].",
+   "en": "The old streets of Paris fascinate me."
+  },
+  {
+   "v": "les urgences",
+   "fr": "On l'a emmené aux [urgences] cette nuit.",
+   "en": "They took him to A&E last night."
+  },
+  {
+   "v": "le manque",
+   "fr": "Je suis fatigué par [manque] de sommeil.",
+   "en": "I'm tired from lack of sleep."
+  },
+  {
+   "v": "la réglementation",
+   "fr": "La [réglementation] sur les drones est très stricte.",
+   "en": "The regulation on drones is very strict."
+  },
+  {
+   "v": "la loi",
+   "fr": "Nul n'est censé ignorer la [loi].",
+   "en": "Ignorance of the law is no excuse."
+  },
+  {
+   "v": "le casse-tête",
+   "fr": "Organiser ce voyage, c'est un vrai [casse-tête].",
+   "en": "Organising this trip is a real headache."
+  },
+  {
+   "v": "à part",
+   "fr": "[À part] toi, personne n'est venu.",
+   "en": "Apart from you, nobody came."
+  },
+  {
+   "v": "un/e psy",
+   "fr": "Elle voit un [psy] une fois par semaine.",
+   "en": "She sees a therapist once a week."
+  },
+  {
+   "v": "la séance",
+   "fr": "La [séance] de cinéma commence à vingt heures.",
+   "en": "The film screening starts at eight."
+  },
+  {
+   "v": "genre (slang)",
+   "fr": "Il était, [genre], super stressé.",
+   "en": "He was, like, super stressed."
+  },
+  {
+   "v": "occidental/e",
+   "fr": "La culture [occidentale] a beaucoup changé.",
+   "en": "Western culture has changed a lot."
+  },
+  {
+   "v": "interagir",
+   "fr": "Les enfants doivent apprendre à [interagir] avec les autres.",
+   "en": "Children have to learn to interact with others."
+  },
+  {
+   "v": "stagner",
+   "fr": "J'ai l'impression de [stagner] dans mon travail.",
+   "en": "I feel like I'm stagnating at work."
+  },
+  {
+   "v": "la bouche bée",
+   "fr": "Le spectacle nous a laissés [bouche bée].",
+   "en": "The show left us open-mouthed."
+  },
+  {
+   "v": "l’écrivain",
+   "fr": "Victor Hugo est mon [écrivain] préféré.",
+   "en": "Victor Hugo is my favourite writer."
+  },
+  {
+   "v": "le contraire",
+   "fr": "Je pense le [contraire].",
+   "en": "I think the opposite."
+  },
+  {
+   "v": "Je m’en fiche",
+   "fr": "Il pleut ? [Je m'en fiche], je sors quand même.",
+   "en": "It's raining? I don't care, I'm going out anyway."
+  },
+  {
+   "v": "arnaquer",
+   "fr": "Le chauffeur de taxi m'a [arnaqué].",
+   "en": "The taxi driver ripped me off."
+  },
+  {
+   "v": "humilier",
+   "fr": "Il l'a [humiliée] devant toute l'équipe.",
+   "en": "He humiliated her in front of the whole team."
+  },
+  {
+   "v": "indifférent/e",
+   "fr": "Ce film ne m'a pas laissé [indifférent].",
+   "en": "That film didn't leave me indifferent."
+  },
+  {
+   "v": "bilingue",
+   "fr": "Leurs enfants sont [bilingues].",
+   "en": "Their children are bilingual."
+  },
+  {
+   "v": "le jeu de mots",
+   "fr": "Je n'ai pas compris son [jeu de mots].",
+   "en": "I didn't get his pun."
+  },
+  {
+   "v": "le rupture",
+   "fr": "Il a du mal à se remettre de la [rupture].",
+   "en": "He's struggling to get over the breakup."
+  },
+  {
+   "v": "la hauteur",
+   "fr": "Quelle est la [hauteur] de la tour Eiffel ?",
+   "en": "How tall is the Eiffel Tower?"
+  },
+  {
+   "v": "Être en quête de",
+   "fr": "Il [est en quête de] sens dans son travail.",
+   "en": "He's searching for meaning in his work."
+  },
+  {
+   "v": "Inversement",
+   "fr": "Je cuisine et, [inversement], elle fait la vaisselle.",
+   "en": "I cook and, the other way round, she does the dishes."
+  },
+  {
+   "v": "pas mal",
+   "fr": "Le film était [pas mal] du tout !",
+   "en": "The film was not bad at all!"
+  },
+  {
+   "v": "la batterie",
+   "fr": "Je n'ai plus de [batterie], je t'appelle plus tard.",
+   "en": "My battery's dead, I'll call you later."
+  },
+  {
+   "v": "la recherche",
+   "fr": "Elle travaille dans la [recherche] médicale.",
+   "en": "She works in medical research."
+  },
+  {
+   "v": "le marché du travail",
+   "fr": "Le [marché du travail] est difficile pour les jeunes.",
+   "en": "The job market is tough for young people."
+  },
+  {
+   "v": "valoriser",
+   "fr": "Un bon manager sait [valoriser] son équipe.",
+   "en": "A good manager knows how to value his team."
+  },
+  {
+   "v": "installer",
+   "fr": "J'ai [installé] l'appli sur mon téléphone.",
+   "en": "I installed the app on my phone."
+  },
+  {
+   "v": "un otage",
+   "fr": "Les [otages] ont enfin été libérés.",
+   "en": "The hostages were finally released."
+  },
+  {
+   "v": "le machisme",
+   "fr": "Le [machisme] existe encore dans beaucoup d'entreprises.",
+   "en": "Male chauvinism still exists in many companies."
+  },
+  {
+   "v": "le porc",
+   "fr": "Elle ne mange pas de [porc].",
+   "en": "She doesn't eat pork."
+  },
+  {
+   "v": "une égalité",
+   "fr": "Ils se battent pour l'[égalité] des salaires.",
+   "en": "They're fighting for equal pay."
+  },
+  {
+   "v": "une inégalité",
+   "fr": "Les [inégalités] augmentent dans le monde.",
+   "en": "Inequalities are growing around the world."
+  },
+  {
+   "v": "véritable",
+   "fr": "C'est un [véritable] ami.",
+   "en": "He's a true friend."
+  },
+  {
+   "v": "inversement",
+   "fr": "Il m'aide en maths et, [inversement], je l'aide en anglais.",
+   "en": "He helps me with maths and, vice versa, I help him with English."
+  },
+  {
+   "v": "au saut du lit",
+   "fr": "[Au saut du lit], je bois un thé.",
+   "en": "As soon as I'm out of bed, I drink a tea."
+  },
+  {
+   "v": "séduisant/e",
+   "fr": "C'est une proposition très [séduisante].",
+   "en": "It's a very attractive offer."
+  },
+  {
+   "v": "cela dit",
+   "fr": "C'est cher. [Cela dit], la qualité est excellente.",
+   "en": "It's expensive. That said, the quality is excellent."
+  },
+  {
+   "v": "être égaux devant qqch",
+   "fr": "Nous [sommes] tous [égaux devant] la loi.",
+   "en": "We are all equal before the law."
+  },
+  {
+   "v": "la marge",
+   "fr": "Écris tes remarques dans la [marge].",
+   "en": "Write your comments in the margin."
+  },
+  {
+   "v": "provoquer",
+   "fr": "L'accident a [provoqué] un énorme bouchon.",
+   "en": "The accident caused a huge traffic jam."
+  },
+  {
+   "v": "intervenir",
+   "fr": "La police a dû [intervenir].",
+   "en": "The police had to intervene."
+  },
+  {
+   "v": "d’après",
+   "fr": "[D'après] la météo, il va neiger.",
+   "en": "According to the forecast, it's going to snow."
+  },
+  {
+   "v": "le chef",
+   "fr": "Le [chef] de ce restaurant est japonais.",
+   "en": "The chef at this restaurant is Japanese."
+  },
+  {
+   "v": "salarié/e",
+   "fr": "Il est [salarié] dans une grande entreprise.",
+   "en": "He's an employee in a big company."
+  },
+  {
+   "v": "fonder",
+   "fr": "Il a [fondé] sa start-up à vingt-cinq ans.",
+   "en": "He founded his start-up at twenty-five."
+  },
+  {
+   "v": "concernant",
+   "fr": "J'ai une question [concernant] la réservation.",
+   "en": "I have a question about the booking."
+  },
+  {
+   "v": "amener",
+   "fr": "Tu peux [amener] ton ami à la soirée.",
+   "en": "You can bring your friend to the party."
+  },
+  {
+   "v": "la mémoire",
+   "fr": "J'ai une très mauvaise [mémoire] des noms.",
+   "en": "I have a very bad memory for names."
+  },
+  {
+   "v": "ce/cette/ces dernier/e/s/es",
+   "fr": "Paul et Marc sont venus ; [ce dernier] était en retard.",
+   "en": "Paul and Marc came; the latter was late."
+  },
+  {
+   "v": "la revanche",
+   "fr": "On veut notre [revanche] la semaine prochaine !",
+   "en": "We want a rematch next week!"
+  },
+  {
+   "v": "le divertissement",
+   "fr": "Pour moi, le foot, c'est juste un [divertissement].",
+   "en": "For me, football is just entertainment."
+  },
+  {
+   "v": "puissant/e",
+   "fr": "C'est un homme très [puissant].",
+   "en": "He's a very powerful man."
+  },
+  {
+   "v": "espionner",
+   "fr": "Arrête d'[espionner] ton ex sur Instagram !",
+   "en": "Stop spying on your ex on Instagram!"
+  },
+  {
+   "v": "bluffant/e",
+   "fr": "Son niveau de français est [bluffant].",
+   "en": "His level of French is amazing."
+  },
+  {
+   "v": "le jour/soir même",
+   "fr": "J'ai reçu le colis [le jour même].",
+   "en": "I got the parcel that very day."
+  },
+  {
+   "v": "convenir À qqn",
+   "fr": "Jeudi, ça te [convient] ?",
+   "en": "Does Thursday suit you?"
+  },
+  {
+   "v": "avaler",
+   "fr": "J'ai [avalé] mon café en deux secondes.",
+   "en": "I gulped down my coffee in two seconds."
+  },
+  {
+   "v": "malsain/e",
+   "fr": "Cette relation est [malsaine].",
+   "en": "This relationship is unhealthy."
+  },
+  {
+   "v": "déplacé/e",
+   "fr": "Sa remarque était complètement [déplacée].",
+   "en": "His comment was completely inappropriate."
+  },
+  {
+   "v": "consentir à",
+   "fr": "Il a fini par [consentir à] nous aider.",
+   "en": "He finally agreed to help us."
+  },
+  {
+   "v": "ne...pas que",
+   "fr": "Il [n'y a pas que] le travail dans la vie !",
+   "en": "There's more to life than work!"
+  },
+  {
+   "v": "la bêtise",
+   "fr": "J'ai fait une [bêtise], je suis désolé.",
+   "en": "I did something stupid, I'm sorry."
+  },
+  {
+   "v": "honteux/honteuse",
+   "fr": "C'est [honteux] de traiter les gens comme ça.",
+   "en": "It's shameful to treat people like that."
+  },
+  {
+   "v": "une arnaque",
+   "fr": "Ce site est une [arnaque], ne paie rien.",
+   "en": "This site is a scam, don't pay anything."
+  },
+  {
+   "v": "la tombe",
+   "fr": "On est allés sur la [tombe] de mon grand-père.",
+   "en": "We went to my grandfather's grave."
+  },
+  {
+   "v": "suggérer",
+   "fr": "Je te [suggère] de réserver à l'avance.",
+   "en": "I suggest you book in advance."
+  },
+  {
+   "v": "la crise",
+   "fr": "La [crise] du logement touche surtout les jeunes.",
+   "en": "The housing crisis mainly affects young people."
+  },
+  {
+   "v": "la foi",
+   "fr": "Elle a gardé la [foi] malgré tout.",
+   "en": "She kept her faith despite everything."
+  },
+  {
+   "v": "vaste",
+   "fr": "Le Louvre est un musée très [vaste].",
+   "en": "The Louvre is a very vast museum."
+  },
+  {
+   "v": "toi-meme",
+   "fr": "Tu l'as fait [toi-même] ? Bravo !",
+   "en": "You did it yourself? Well done!"
+  },
+  {
+   "v": "les coulisses",
+   "fr": "On a visité les [coulisses] du théâtre.",
+   "en": "We visited the backstage of the theatre."
+  },
+  {
+   "v": "supplémentaire/sup",
+   "fr": "J'ai fait deux heures [supplémentaires] hier.",
+   "en": "I did two hours' overtime yesterday."
+  },
+  {
+   "v": "publier",
+   "fr": "Elle a [publié] une photo de Paris sur Instagram.",
+   "en": "She posted a photo of Paris on Instagram."
+  },
+  {
+   "v": "capter",
+   "fr": "Je n'ai rien [capté] à ce qu'il a dit.",
+   "en": "I didn't get anything he said."
+  },
+  {
+   "v": "le spectre",
+   "fr": "Ce métier couvre un large [spectre] de compétences.",
+   "en": "This job covers a broad spectrum of skills."
+  },
+  {
+   "v": "rajouter",
+   "fr": "Tu peux [rajouter] un peu de sel ?",
+   "en": "Can you add a bit more salt?"
+  },
+  {
+   "v": "l'autre volet",
+   "fr": "[L'autre volet] du projet concerne la formation.",
+   "en": "The other part of the project concerns training."
+  },
+  {
+   "v": "véhiculer",
+   "fr": "Ce film [véhicule] un message d'espoir.",
+   "en": "This film conveys a message of hope."
+  },
+  {
+   "v": "se brosser",
+   "fr": "[Brosse-toi] les dents avant de dormir.",
+   "en": "Brush your teeth before going to sleep."
+  },
+  {
+   "v": "le gardien de but",
+   "fr": "Le [gardien de but] a arrêté le penalty.",
+   "en": "The goalkeeper saved the penalty."
+  },
+  {
+   "v": "gardien/ne",
+   "fr": "Le [gardien] de l'immeuble a mes clés.",
+   "en": "The building's caretaker has my keys."
+  },
+  {
+   "v": "l’augmentation",
+   "fr": "J'ai demandé une [augmentation] à mon patron.",
+   "en": "I asked my boss for a raise."
+  },
+  {
+   "v": "diplômé/e",
+   "fr": "Elle est [diplômée] en informatique.",
+   "en": "She has a degree in computer science."
+  },
+  {
+   "v": "recruter",
+   "fr": "On [recrute] deux développeurs cette année.",
+   "en": "We're hiring two developers this year."
+  },
+  {
+   "v": "croissant",
+   "fr": "Il y a un intérêt [croissant] pour l'IA.",
+   "en": "There's growing interest in AI."
+  },
+  {
+   "v": "deux fois plus de",
+   "fr": "Il y a [deux fois plus de] monde que l'an dernier.",
+   "en": "There are twice as many people as last year."
+  },
+  {
+   "v": "le classement",
+   "fr": "Le PSG est premier au [classement].",
+   "en": "PSG are top of the table."
+  },
+  {
+   "v": "en bas de",
+   "fr": "La boulangerie est [en bas de] chez moi.",
+   "en": "The bakery is downstairs from my place."
+  },
+  {
+   "v": "accueillir",
+   "fr": "Merci de m'avoir [accueilli] !",
+   "en": "Thank you for having me!"
+  },
+  {
+   "v": "l’année scolaire",
+   "fr": "L'[année scolaire] commence en septembre.",
+   "en": "The school year starts in September."
+  },
+  {
+   "v": "accompagner",
+   "fr": "Tu veux m'[accompagner] à la gare ?",
+   "en": "Do you want to come with me to the station?"
+  },
+  {
+   "v": "maître/maîtresse",
+   "fr": "La [maîtresse] a donné des devoirs aux enfants.",
+   "en": "The teacher gave the children homework."
+  },
+  {
+   "v": "projeter",
+   "fr": "Ils vont [projeter] le film en plein air.",
+   "en": "They're going to screen the film outdoors."
+  },
+  {
+   "v": "le rayon",
+   "fr": "Les pâtes sont au [rayon] 4.",
+   "en": "The pasta is in aisle 4."
+  },
+  {
+   "v": "le gaspillage",
+   "fr": "Jeter ce pain, c'est du [gaspillage].",
+   "en": "Throwing away this bread is a waste."
+  },
+  {
+   "v": "le yaourt",
+   "fr": "Je prends un [yaourt] au petit-déj.",
+   "en": "I have a yoghurt for breakfast."
+  },
+  {
+   "v": "volontiers",
+   "fr": "Un café ? [Volontiers] !",
+   "en": "A coffee? Gladly!"
+  },
+  {
+   "v": "introduire",
+   "fr": "Elle a [introduit] la clé dans la serrure.",
+   "en": "She put the key in the lock."
+  },
+  {
+   "v": "chargé/e",
+   "fr": "J'ai eu une semaine très [chargée].",
+   "en": "I've had a very busy week."
+  },
+  {
+   "v": "La naissance",
+   "fr": "Elle m'a annoncé la [naissance] de son fils.",
+   "en": "She told me about the birth of her son."
+  },
+  {
+   "v": "la chair",
+   "fr": "J'ai la [chair] de poule.",
+   "en": "I've got goosebumps."
+  },
+  {
+   "v": "une enquête",
+   "fr": "La police a ouvert une [enquête].",
+   "en": "The police have opened an investigation."
+  },
+  {
+   "v": "le soutien",
+   "fr": "Merci pour ton [soutien].",
+   "en": "Thanks for your support."
+  },
+  {
+   "v": "évoquer",
+   "fr": "Il a [évoqué] son enfance au Maroc.",
+   "en": "He talked about his childhood in Morocco."
+  },
+  {
+   "v": "inédit/e",
+   "fr": "C'est une situation [inédite].",
+   "en": "It's an unprecedented situation."
+  },
+  {
+   "v": "s'exprimer",
+   "fr": "J'ai du mal à [m'exprimer] quand je suis stressé.",
+   "en": "I find it hard to express myself when I'm stressed."
+  },
+  {
+   "v": "rouvrir",
+   "fr": "Le musée [rouvre] après les travaux.",
+   "en": "The museum is reopening after the works."
+  },
+  {
+   "v": "agréger",
+   "fr": "L'outil [agrège] les données de plusieurs sources.",
+   "en": "The tool aggregates data from several sources."
+  },
+  {
+   "v": "contrer",
+   "fr": "Il a su [contrer] tous mes arguments.",
+   "en": "He managed to counter all my arguments."
+  },
+  {
+   "v": "polluer",
+   "fr": "Les voitures [polluent] énormément.",
+   "en": "Cars pollute enormously."
+  },
+  {
+   "v": "la trace",
+   "fr": "Il n'a laissé aucune [trace].",
+   "en": "He left no trace."
+  },
+  {
+   "v": "exercer",
+   "fr": "Elle [exerce] le métier d'avocate depuis dix ans.",
+   "en": "She has been practising as a lawyer for ten years."
+  },
+  {
+   "v": "littéralement",
+   "fr": "J'étais [littéralement] mort de rire.",
+   "en": "I was literally dying of laughter."
+  },
+  {
+   "v": "une émeute",
+   "fr": "Une [émeute] a éclaté après le match.",
+   "en": "A riot broke out after the match."
+  },
+  {
+   "v": "le trajet",
+   "fr": "Le [trajet] dure une heure en train.",
+   "en": "The journey takes an hour by train."
+  },
+  {
+   "v": "zapper",
+   "fr": "J'ai complètement [zappé] notre rendez-vous !",
+   "en": "I completely forgot our appointment!"
+  },
+  {
+   "v": "se dire",
+   "fr": "Je [me suis dit] : pourquoi pas Paris ?",
+   "en": "I said to myself: why not Paris?"
+  },
+  {
+   "v": "le pognon",
+   "fr": "Il a gagné un paquet de [pognon].",
+   "en": "He made a load of money."
+  },
+  {
+   "v": "farfelu/e",
+   "fr": "Il a toujours des idées [farfelues].",
+   "en": "He always has wacky ideas."
+  },
+  {
+   "v": "le tournage",
+   "fr": "Le [tournage] du film a lieu à Montmartre.",
+   "en": "The filming is taking place in Montmartre."
+  },
+  {
+   "v": "la rivalité",
+   "fr": "Il y a une grande [rivalité] entre Paris et Marseille.",
+   "en": "There's a big rivalry between Paris and Marseille."
+  },
+  {
+   "v": "une angoisse",
+   "fr": "Prendre l'avion, c'est une vraie [angoisse] pour moi.",
+   "en": "Flying is a real source of anxiety for me."
+  },
+  {
+   "v": "malin/maligne",
+   "fr": "Elle est [maligne], elle a tout de suite compris.",
+   "en": "She's clever, she understood straight away."
+  },
+  {
+   "v": "une ordre",
+   "fr": "Il n'aime pas recevoir des [ordres].",
+   "en": "He doesn't like taking orders."
+  },
+  {
+   "v": "pourri/e",
+   "fr": "Ce fruit est [pourri], jette-le.",
+   "en": "This fruit is rotten, throw it away."
+  },
+  {
+   "v": "le pourcentage",
+   "fr": "Quel [pourcentage] de réduction ?",
+   "en": "What percentage discount?"
+  },
+  {
+   "v": "le champ",
+   "fr": "Il y a des vaches dans le [champ].",
+   "en": "There are cows in the field."
+  },
+  {
+   "v": "le tuto",
+   "fr": "J'ai appris à faire des crêpes avec un [tuto].",
+   "en": "I learned to make crêpes with a tutorial."
+  },
+  {
+   "v": "le resto",
+   "fr": "On se fait un petit [resto] ce soir ?",
+   "en": "Shall we go out for a meal tonight?"
+  },
+  {
+   "v": "le cimetière",
+   "fr": "Jim Morrison est enterré au [cimetière] du Père-Lachaise.",
+   "en": "Jim Morrison is buried in Père-Lachaise cemetery."
+  },
+  {
+   "v": "exciter",
+   "fr": "Le bruit de la balle [excite] le chien. (Attention : pour une personne, souvent sexuel.)",
+   "en": "The sound of the ball gets the dog excited. (Careful: for a person it's often sexual.)"
+  },
+  {
+   "v": "filer qqch à qqn",
+   "fr": "Tu peux me [filer] ton numéro ?",
+   "en": "Can you give me your number?"
+  },
+  {
+   "v": "emballer",
+   "fr": "Le projet ne m'[emballe] pas trop.",
+   "en": "I'm not too thrilled about the project."
+  },
+  {
+   "v": "valable",
+   "fr": "Ce billet est [valable] toute la journée.",
+   "en": "This ticket is valid all day."
+  },
+  {
+   "v": "l'ado",
+   "fr": "Mon frère est un [ado] de quinze ans.",
+   "en": "My brother is a fifteen-year-old teenager."
+  },
+  {
+   "v": "un indice",
+   "fr": "Je ne trouve pas, donne-moi un [indice] !",
+   "en": "I can't get it, give me a clue!"
+  },
+  {
+   "v": "la fillette",
+   "fr": "Une [fillette] jouait dans le parc.",
+   "en": "A little girl was playing in the park."
+  },
+  {
+   "v": "gamin/e",
+   "fr": "Arrête de faire le [gamin] !",
+   "en": "Stop acting like a kid!"
+  },
+  {
+   "v": "frappé/e",
+   "fr": "Il est complètement [frappé], ce mec !",
+   "en": "That guy is completely nuts!"
+  },
+  {
+   "v": "jaloux/jalouse",
+   "fr": "Il est [jaloux] de son frère.",
+   "en": "He's jealous of his brother."
+  },
+  {
+   "v": "croyant/e",
+   "fr": "Ma grand-mère est très [croyante].",
+   "en": "My grandmother is very religious."
+  },
+  {
+   "v": "La mobilisation",
+   "fr": "La [mobilisation] contre la réforme continue.",
+   "en": "The mobilisation against the reform continues."
+  },
+  {
+   "v": "coiffeur/coiffeuse",
+   "fr": "Je vais chez le [coiffeur] demain.",
+   "en": "I'm going to the hairdresser tomorrow."
+  },
+  {
+   "v": "Ce n'est pas toujours rose",
+   "fr": "Vivre à l'étranger, [ce n'est pas toujours rose].",
+   "en": "Living abroad isn't always easy."
+  },
+  {
+   "v": "avancer",
+   "fr": "Le projet [avance] bien.",
+   "en": "The project is moving forward well."
+  },
+  {
+   "v": "bénir",
+   "fr": "Le rabbin a [béni] les mariés.",
+   "en": "The rabbi blessed the bride and groom."
+  },
+  {
+   "v": "infirmier/e",
+   "fr": "Ma cousine est [infirmière] à l'hôpital.",
+   "en": "My cousin is a nurse at the hospital."
+  },
+  {
+   "v": "le désaccord",
+   "fr": "On est en [désaccord] sur ce point.",
+   "en": "We disagree on this point."
+  },
+  {
+   "v": "ça vaut la peine",
+   "fr": "Le Louvre, [ça vaut la peine], même avec la queue.",
+   "en": "The Louvre is worth it, even with the queue."
+  },
+  {
+   "v": "heure de pointe",
+   "fr": "Évite le métro à l'[heure de pointe].",
+   "en": "Avoid the metro at rush hour."
+  },
+  {
+   "v": "la circulation",
+   "fr": "Il y a beaucoup de [circulation] sur le périph.",
+   "en": "There's a lot of traffic on the ring road."
+  },
+  {
+   "v": "beaucoup de monde",
+   "fr": "Il y avait [beaucoup de monde] au marché de Noël.",
+   "en": "There were a lot of people at the Christmas market."
+  },
+  {
+   "v": "un inconvénient",
+   "fr": "Le seul [inconvénient], c'est le bruit.",
+   "en": "The only drawback is the noise."
+  },
+  {
+   "v": "un avantage",
+   "fr": "Le télétravail a beaucoup d'[avantages].",
+   "en": "Remote work has lots of advantages."
+  },
+  {
+   "v": "un effet",
+   "fr": "Ce médicament fait [effet] en vingt minutes.",
+   "en": "This medicine takes effect in twenty minutes."
+  },
+  {
+   "v": "une occasion",
+   "fr": "C'est l'[occasion] parfaite pour pratiquer ton français.",
+   "en": "It's the perfect opportunity to practise your French."
+  },
+  {
+   "v": "démodé/e",
+   "fr": "Ce pantalon est complètement [démodé].",
+   "en": "These trousers are completely out of fashion."
+  },
+  {
+   "v": "la myrtille",
+   "fr": "J'adore les muffins aux [myrtilles].",
+   "en": "I love blueberry muffins."
+  },
+  {
+   "v": "faire profil bas",
+   "fr": "Après sa gaffe, il a préféré [faire profil bas].",
+   "en": "After his blunder he chose to keep a low profile."
+  },
+  {
+   "v": "fournir",
+   "fr": "L'entreprise [fournit] l'ordinateur.",
+   "en": "The company provides the computer."
+  },
+  {
+   "v": "abonner",
+   "fr": "Je me suis [abonné] à sa chaîne.",
+   "en": "I subscribed to his channel."
+  },
+  {
+   "v": "la nounou",
+   "fr": "La [nounou] garde les enfants le mercredi.",
+   "en": "The nanny looks after the children on Wednesdays."
+  },
+  {
+   "v": "le biberon",
+   "fr": "Le bébé a fini son [biberon].",
+   "en": "The baby finished his bottle."
+  },
+  {
+   "v": "la couche",
+   "fr": "Il faut changer la [couche] du bébé.",
+   "en": "The baby's nappy needs changing."
+  },
+  {
+   "v": "confiant/e",
+   "fr": "Je suis [confiant] pour l'entretien.",
+   "en": "I'm confident about the interview."
+  },
+  {
+   "v": "s’assortir",
+   "fr": "Ta chemise [s'assortit] bien avec ta veste.",
+   "en": "Your shirt goes well with your jacket."
+  },
+  {
+   "v": "assortir",
+   "fr": "Elle [assortit] toujours son sac à ses chaussures.",
+   "en": "She always matches her bag to her shoes."
+  },
+  {
+   "v": "ouvrir un boulevard à qqn",
+   "fr": "L'erreur du défenseur a [ouvert un boulevard à] l'attaquant.",
+   "en": "The defender's mistake cleared the way for the striker."
+  },
+  {
+   "v": "les mômes",
+   "fr": "Les [mômes] jouent dans la cour.",
+   "en": "The kids are playing in the yard."
+  },
+  {
+   "v": "chier",
+   "fr": "Il faut que j'aille [chier] (très vulgaire, dis plutôt « aller aux toilettes »).",
+   "en": "I need to take a crap (very vulgar; say \"aller aux toilettes\")."
+  },
+  {
+   "v": "gifler",
+   "fr": "Elle l'a [giflé] devant tout le monde.",
+   "en": "She slapped him in front of everyone."
+  },
+  {
+   "v": "obscur/e",
+   "fr": "La pièce était [obscure] et froide.",
+   "en": "The room was dark and cold."
+  },
+  {
+   "v": "l’esclave",
+   "fr": "Je ne suis pas ton [esclave] !",
+   "en": "I'm not your slave!"
+  },
+  {
+   "v": "hurler",
+   "fr": "Les supporters [hurlaient] dans le stade.",
+   "en": "The fans were screaming in the stadium."
+  },
+  {
+   "v": "faire semblant de",
+   "fr": "Il [fait semblant de] dormir.",
+   "en": "He's pretending to sleep."
+  },
+  {
+   "v": "trinquer",
+   "fr": "On [trinque] à ta santé !",
+   "en": "Let's raise a glass to your health!"
+  },
+  {
+   "v": "le plafond",
+   "fr": "Il y a une fuite au [plafond].",
+   "en": "There's a leak in the ceiling."
+  },
+  {
+   "v": "rouler",
+   "fr": "On a [roulé] toute la nuit jusqu'à Andorre.",
+   "en": "We drove all night to Andorra."
+  },
+  {
+   "v": "le bricolage",
+   "fr": "Mon père adore le [bricolage].",
+   "en": "My father loves DIY."
+  },
+  {
+   "v": "férié/e",
+   "fr": "Lundi, c'est un jour [férié].",
+   "en": "Monday is a public holiday."
+  },
+  {
+   "v": "l’auto-école",
+   "fr": "Il prend des cours à l'[auto-école].",
+   "en": "He's taking lessons at the driving school."
+  },
+  {
+   "v": "le rond-point",
+   "fr": "Au [rond-point], prends la deuxième sortie.",
+   "en": "At the roundabout, take the second exit."
+  },
+  {
+   "v": "Le prophète",
+   "fr": "Moïse est un [prophète] important.",
+   "en": "Moses is an important prophet."
+  },
+  {
+   "v": "la prophétie",
+   "fr": "Sa [prophétie] s'est réalisée.",
+   "en": "His prophecy came true."
+  },
+  {
+   "v": "calmement",
+   "fr": "Explique-moi [calmement] ce qui s'est passé.",
+   "en": "Tell me calmly what happened."
+  },
+  {
+   "v": "un/e des deux",
+   "fr": "[L'un des deux] doit rester à la maison.",
+   "en": "One of the two has to stay at home."
+  },
+  {
+   "v": "rapprocher",
+   "fr": "Ce voyage nous a [rapprochés].",
+   "en": "This trip brought us closer."
+  },
+  {
+   "v": "se rapprocher",
+   "fr": "[Rapproche-toi], tu ne vois rien de là-bas.",
+   "en": "Come closer, you can't see anything from there."
+  },
+  {
+   "v": "se reparler",
+   "fr": "Après la dispute, ils ont mis un mois à [se reparler].",
+   "en": "After the argument it took them a month to speak again."
+  },
+  {
+   "v": "se parler",
+   "fr": "On [se parle] tous les jours au téléphone.",
+   "en": "We talk to each other on the phone every day."
+  },
+  {
+   "v": "le caddie",
+   "fr": "Je prends un [caddie] ou un panier ?",
+   "en": "Shall I take a trolley or a basket?"
+  },
+  {
+   "v": "la commande",
+   "fr": "Ma [commande] arrive demain.",
+   "en": "My order arrives tomorrow."
+  },
+  {
+   "v": "la bénédiction",
+   "fr": "Ils ont reçu la [bénédiction] de leurs parents.",
+   "en": "They got their parents' blessing."
+  },
+  {
+   "v": "embarrassant/e",
+   "fr": "C'était un moment très [embarrassant].",
+   "en": "It was a very embarrassing moment."
+  },
+  {
+   "v": "pour dire la vérité",
+   "fr": "[Pour dire la vérité], je n'ai pas aimé le film.",
+   "en": "To tell the truth, I didn't like the film."
+  },
+  {
+   "v": "réciter",
+   "fr": "Les enfants [récitent] un poème.",
+   "en": "The children are reciting a poem."
+  },
+  {
+   "v": "la mouche",
+   "fr": "Il y a une [mouche] dans ma soupe !",
+   "en": "There's a fly in my soup!"
+  },
+  {
+   "v": "faire chier qqn",
+   "fr": "Il me [fait chier] avec ses questions (vulgaire).",
+   "en": "He's pissing me off with his questions (vulgar)."
+  },
+  {
+   "v": "niquer",
+   "fr": "Attention : « [niquer] » est très vulgaire, à éviter.",
+   "en": "Careful: \"niquer\" is very vulgar, avoid it."
+  },
+  {
+   "v": "la sonnette",
+   "fr": "J'ai entendu la [sonnette], quelqu'un est à la porte.",
+   "en": "I heard the doorbell, someone's at the door."
+  },
+  {
+   "v": "s'en foutre",
+   "fr": "Il [s'en fout] complètement de ce qu'on pense.",
+   "en": "He couldn't care less what we think."
+  },
+  {
+   "v": "menacer",
+   "fr": "Il a [menacé] de démissionner.",
+   "en": "He threatened to resign."
+  },
+  {
+   "v": "être en rut",
+   "fr": "Au printemps, les cerfs [sont en rut].",
+   "en": "In spring the stags are in rut."
+  },
+  {
+   "v": "le/la vierge",
+   "fr": "La [Vierge] Marie est partout dans les églises.",
+   "en": "The Virgin Mary is everywhere in the churches."
+  },
+  {
+   "v": "se faire qqn",
+   "fr": "Il raconte qu'il veut [se faire] cette fille (vulgaire).",
+   "en": "He says he wants to hook up with that girl (vulgar)."
+  },
+  {
+   "v": "x contre y",
+   "fr": "Je parie dix [contre] un qu'il sera en retard.",
+   "en": "I bet ten to one he'll be late."
+  },
+  {
+   "v": "les fesses",
+   "fr": "Je suis tombé sur les [fesses] sur la piste.",
+   "en": "I fell on my backside on the slope."
+  },
+  {
+   "v": "pisser",
+   "fr": "Le chien a [pissé] contre l'arbre.",
+   "en": "The dog peed against the tree."
+  },
+  {
+   "v": "rattraper",
+   "fr": "Cours, tu vas le [rattraper] !",
+   "en": "Run, you'll catch up with him!"
+  },
+  {
+   "v": "maintenir",
+   "fr": "Il faut [maintenir] la température à vingt degrés.",
+   "en": "The temperature has to be kept at twenty degrees."
+  },
+  {
+   "v": "le foyer",
+   "fr": "Elle est mère au [foyer].",
+   "en": "She's a stay-at-home mother."
+  },
+  {
+   "v": "mondial/e",
+   "fr": "Le réchauffement [mondial] nous concerne tous.",
+   "en": "Global warming concerns us all."
+  },
+  {
+   "v": "la pression",
+   "fr": "Un demi [pression], s'il vous plaît !",
+   "en": "A half of draught beer, please!"
+  },
+  {
+   "v": "justifier",
+   "fr": "Tu n'as pas besoin de te [justifier].",
+   "en": "You don't need to justify yourself."
+  },
+  {
+   "v": "inacceptable",
+   "fr": "Ce comportement est [inacceptable].",
+   "en": "This behaviour is unacceptable."
+  },
+  {
+   "v": "laisser qqn faire",
+   "fr": "[Laisse-moi faire], je sais réparer ça.",
+   "en": "Let me do it, I know how to fix this."
+  },
+  {
+   "v": "le maintien de l'ordre",
+   "fr": "Des policiers sont là pour le [maintien de l'ordre].",
+   "en": "Police officers are there to keep public order."
+  },
+  {
+   "v": "par la force des choses",
+   "fr": "[Par la force des choses], j'ai appris à cuisiner.",
+   "en": "Out of necessity, I learned to cook."
+  },
+  {
+   "v": "le cours particulier",
+   "fr": "Elle prend des [cours particuliers] de piano.",
+   "en": "She takes private piano lessons."
+  },
+  {
+   "v": "avoir du pot",
+   "fr": "Tu [as du pot], il reste une place !",
+   "en": "You're lucky, there's one seat left!"
+  },
+  {
+   "v": "manque de pot",
+   "fr": "[Manque de pot], le musée était fermé.",
+   "en": "Bad luck, the museum was closed."
+  },
+  {
+   "v": "apparemment",
+   "fr": "[Apparemment], il va neiger demain.",
+   "en": "Apparently it's going to snow tomorrow."
+  },
+  {
+   "v": "à temps plein",
+   "fr": "Je travaille [à temps plein].",
+   "en": "I work full time."
+  },
+  {
+   "v": "traiter",
+   "fr": "Il [traite] ses employés avec respect.",
+   "en": "He treats his employees with respect."
+  },
+  {
+   "v": "extérieur/e",
+   "fr": "On mange à l'[extérieur] ? Il fait beau.",
+   "en": "Shall we eat outside? It's nice out."
+  },
+  {
+   "v": "revivre",
+   "fr": "Je voudrais [revivre] cette soirée.",
+   "en": "I'd love to relive that evening."
+  },
+  {
+   "v": "progressivement",
+   "fr": "Mon français s'améliore [progressivement].",
+   "en": "My French is gradually improving."
+  },
+  {
+   "v": "se faire",
+   "fr": "Je n'arrive pas à [me faire] au froid.",
+   "en": "I can't get used to the cold."
+  },
+  {
+   "v": "conseiller de + verb",
+   "fr": "Je te [conseille de] réserver tôt.",
+   "en": "I advise you to book early."
+  },
+  {
+   "v": "aider à qqch",
+   "fr": "Ce livre m'a [aidé à] comprendre la grammaire.",
+   "en": "This book helped me understand the grammar."
+  },
+  {
+   "v": "recommencer",
+   "fr": "Je me suis trompé, je [recommence].",
+   "en": "I made a mistake, I'm starting again."
+  },
+  {
+   "v": "le canard",
+   "fr": "J'ai commandé du magret de [canard].",
+   "en": "I ordered duck breast."
+  },
+  {
+   "v": "se réconcilier",
+   "fr": "Ils se sont disputés, puis ils [se sont réconciliés].",
+   "en": "They argued, then they made up."
+  },
+  {
+   "v": "jurer",
+   "fr": "Je te [jure] que c'est vrai !",
+   "en": "I swear to you it's true!"
+  },
+  {
+   "v": "mettre qqn d'accord",
+   "fr": "Ce dessert va [mettre] tout le monde [d'accord].",
+   "en": "This dessert will get everyone to agree."
+  },
+  {
+   "v": "viril",
+   "fr": "Il se croit très [viril] avec sa barbe.",
+   "en": "He thinks he's very manly with his beard."
+  },
+  {
+   "v": "la connerie",
+   "fr": "Arrête de dire des [conneries] !",
+   "en": "Stop talking rubbish!"
+  },
+  {
+   "v": "régler",
+   "fr": "Il faut [régler] ce problème avant le départ.",
+   "en": "We have to sort this problem out before leaving."
+  },
+  {
+   "v": "géant/e",
+   "fr": "On a mangé une pizza [géante].",
+   "en": "We ate a giant pizza."
+  },
+  {
+   "v": "le maillot de bain",
+   "fr": "N'oublie pas ton [maillot de bain] !",
+   "en": "Don't forget your swimsuit!"
+  },
+  {
+   "v": "déprimé/e",
+   "fr": "Il est un peu [déprimé] depuis l'hiver.",
+   "en": "He's been a bit down since winter."
+  },
+  {
+   "v": "espèce + insult",
+   "fr": "[Espèce d'idiot], tu as encore perdu tes clés !",
+   "en": "You idiot, you've lost your keys again!"
+  },
+  {
+   "v": "carrément",
+   "fr": "C'est [carrément] mieux comme ça.",
+   "en": "It's way better like that."
+  },
+  {
+   "v": "le bras droit",
+   "fr": "Elle est le [bras droit] du directeur.",
+   "en": "She's the director's right-hand woman."
+  },
+  {
+   "v": "se répéter",
+   "fr": "Désolé de [me répéter], mais c'est important.",
+   "en": "Sorry to repeat myself, but it's important."
+  },
+  {
+   "v": "un orteil",
+   "fr": "Je me suis cogné l'[orteil] contre la table.",
+   "en": "I stubbed my toe on the table."
+  },
+  {
+   "v": "épouser qqn",
+   "fr": "Il a [épousé] son amour de jeunesse.",
+   "en": "He married his childhood sweetheart."
+  },
+  {
+   "v": "le gazole",
+   "fr": "Ma voiture roule au [gazole].",
+   "en": "My car runs on diesel."
+  },
+  {
+   "v": "le/la libraire",
+   "fr": "La [libraire] m'a conseillé un super roman.",
+   "en": "The bookseller recommended a great novel."
+  },
+  {
+   "v": "passionné/e",
+   "fr": "Il est [passionné] de foot.",
+   "en": "He's passionate about football."
+  },
+  {
+   "v": "intituler",
+   "fr": "Son livre est [intitulé] « Paris, mon amour ».",
+   "en": "His book is titled \"Paris, mon amour\"."
+  },
+  {
+   "v": "un atelier",
+   "fr": "Je participe à un [atelier] d'impro samedi.",
+   "en": "I'm taking part in an impro workshop on Saturday."
+  },
+  {
+   "v": "cohérent/e",
+   "fr": "Ton argument n'est pas très [cohérent].",
+   "en": "Your argument isn't very coherent."
+  },
+  {
+   "v": "anglophone",
+   "fr": "Il y a beaucoup d'[anglophones] dans le Marais.",
+   "en": "There are a lot of English speakers in the Marais."
+  },
+  {
+   "v": "une émission",
+   "fr": "Je regarde une [émission] de cuisine.",
+   "en": "I'm watching a cooking show."
+  },
+  {
+   "v": "la proposition",
+   "fr": "J'ai accepté sa [proposition].",
+   "en": "I accepted his offer."
+  },
+  {
+   "v": "le collège",
+   "fr": "Mon petit frère entre au [collège] l'an prochain.",
+   "en": "My little brother starts secondary school next year."
+  },
+  {
+   "v": "l'actualité",
+   "fr": "Je suis l'[actualité] française tous les jours.",
+   "en": "I follow the French news every day."
+  },
+  {
+   "v": "la connaissance",
+   "fr": "Il a une bonne [connaissance] de l'histoire.",
+   "en": "He has a good knowledge of history."
+  },
+  {
+   "v": "imparfait/e",
+   "fr": "Mon français est encore [imparfait].",
+   "en": "My French is still imperfect."
+  },
+  {
+   "v": "réellement",
+   "fr": "Tu crois [réellement] qu'il va venir ?",
+   "en": "Do you really think he'll come?"
+  },
+  {
+   "v": "émettre",
+   "fr": "Il a [émis] une idée intéressante.",
+   "en": "He put forward an interesting idea."
+  },
+  {
+   "v": "la découverte",
+   "fr": "Ce restaurant, c'est une belle [découverte] !",
+   "en": "This restaurant is a great find!"
+  },
+  {
+   "v": "une entité",
+   "fr": "Chaque filiale est une [entité] indépendante.",
+   "en": "Each subsidiary is an independent entity."
+  },
+  {
+   "v": "le parcours",
+   "fr": "Raconte-moi ton [parcours].",
+   "en": "Tell me about your background."
+  },
+  {
+   "v": "le parcours professionnel",
+   "fr": "Son [parcours professionnel] est impressionnant.",
+   "en": "Her career path is impressive."
+  },
+  {
+   "v": "la noblesse",
+   "fr": "Il y a une certaine [noblesse] dans ce métier.",
+   "en": "There's a certain nobility in this profession."
+  },
+  {
+   "v": "chercheur/chercheuse",
+   "fr": "Elle est [chercheuse] en biologie.",
+   "en": "She's a biology researcher."
+  },
+  {
+   "v": "la première",
+   "fr": "Ma nièce est en [première] cette année.",
+   "en": "My niece is in eleventh grade this year."
+  },
+  {
+   "v": "la terminale",
+   "fr": "En [terminale], on passe le bac.",
+   "en": "In twelfth grade you take the baccalaureate."
+  },
+  {
+   "v": "convenu/e",
+   "fr": "Comme [convenu], je t'envoie le document.",
+   "en": "As agreed, I'm sending you the document."
+  },
+  {
+   "v": "pardonner",
+   "fr": "Je te [pardonne], mais ne recommence pas.",
+   "en": "I forgive you, but don't do it again."
+  },
+  {
+   "v": "fidèle",
+   "fr": "Mon chien est très [fidèle].",
+   "en": "My dog is very loyal."
+  },
+  {
+   "v": "le haricot",
+   "fr": "Je prends du poulet avec des [haricots] verts.",
+   "en": "I'll have chicken with green beans."
+  },
+  {
+   "v": "la salle",
+   "fr": "La [salle] était pleine pour le spectacle.",
+   "en": "The hall was full for the show."
+  },
+  {
+   "v": "nous deux",
+   "fr": "Ce soir, c'est juste [nous deux].",
+   "en": "Tonight it's just the two of us."
+  },
+  {
+   "v": "inouï/e",
+   "fr": "C'est d'une violence [inouïe].",
+   "en": "It's unbelievably violent."
+  },
+  {
+   "v": "une lueur d’espoir",
+   "fr": "Il y a encore une [lueur d'espoir].",
+   "en": "There's still a glimmer of hope."
+  },
+  {
+   "v": "parler cru",
+   "fr": "Il aime [parler cru], sans filtre.",
+   "en": "He likes to speak bluntly, with no filter."
+  },
+  {
+   "v": "être en vie",
+   "fr": "Heureusement, tout le monde [est en vie].",
+   "en": "Luckily everyone is alive."
+  },
+  {
+   "v": "priver",
+   "fr": "On l'a [privé] de dessert.",
+   "en": "They took away his dessert."
+  },
+  {
+   "v": "récompenser",
+   "fr": "L'équipe a été [récompensée] pour ses efforts.",
+   "en": "The team was rewarded for its efforts."
+  },
+  {
+   "v": "la récompense",
+   "fr": "Une [récompense] est offerte à qui retrouvera le chien.",
+   "en": "A reward is offered to whoever finds the dog."
+  },
+  {
+   "v": "la responsable du personnel",
+   "fr": "La [responsable du personnel] m'a appelé pour l'entretien.",
+   "en": "The HR manager called me about the interview."
+  },
+  {
+   "v": "à temps complet",
+   "fr": "Ce poste est [à temps complet].",
+   "en": "This position is full time."
+  },
+  {
+   "v": "ignorer",
+   "fr": "J'[ignorais] que tu parlais hébreu.",
+   "en": "I didn't know you spoke Hebrew."
+  },
+  {
+   "v": "la mesure",
+   "fr": "Le gouvernement a pris de nouvelles [mesures].",
+   "en": "The government has taken new measures."
+  },
+  {
+   "v": "à propos de",
+   "fr": "Je voulais te parler [à propos de] samedi.",
+   "en": "I wanted to talk to you about Saturday."
+  },
+  {
+   "v": "quoi de neuf?",
+   "fr": "Salut ! [Quoi de neuf] ?",
+   "en": "Hi! What's new?"
+  },
+  {
+   "v": "la main-d’œuvre",
+   "fr": "Le secteur manque de [main-d'œuvre].",
+   "en": "The sector is short of labour."
+  },
+  {
+   "v": "s'inscrire",
+   "fr": "Je [me suis inscrit] à un cours de français.",
+   "en": "I signed up for a French class."
+  },
+  {
+   "v": "compenser",
+   "fr": "Le café [compense] le manque de sommeil.",
+   "en": "Coffee makes up for the lack of sleep."
+  },
+  {
+   "v": "les secteurs de pointe",
+   "fr": "Israël investit dans les [secteurs de pointe].",
+   "en": "Israel invests in cutting-edge sectors."
+  },
+  {
+   "v": "se remettre",
+   "fr": "Ils [se sont remis] ensemble après six mois.",
+   "en": "They got back together after six months."
+  },
+  {
+   "v": "avoir honte de",
+   "fr": "J'[ai honte de] mon accent.",
+   "en": "I'm ashamed of my accent."
+  },
+  {
+   "v": "Une astuce",
+   "fr": "J'ai une [astuce] pour retenir les mots.",
+   "en": "I have a trick for remembering words."
+  },
+  {
+   "v": "se dépasser",
+   "fr": "En montagne, il faut [se dépasser].",
+   "en": "In the mountains you have to push yourself."
+  },
+  {
+   "v": "le muscle",
+   "fr": "J'ai mal aux [muscles] après le ski.",
+   "en": "My muscles ache after skiing."
+  },
+  {
+   "v": "le tri sélectif",
+   "fr": "À Paris, on fait le [tri sélectif].",
+   "en": "In Paris people sort their rubbish for recycling."
+  },
+  {
+   "v": "le navire",
+   "fr": "Le [navire] est arrivé au port.",
+   "en": "The ship arrived in port."
+  },
+  {
+   "v": "la pincée",
+   "fr": "Ajoute une [pincée] de sel.",
+   "en": "Add a pinch of salt."
+  },
+  {
+   "v": "la virgule",
+   "fr": "On écrit 3,5 avec une [virgule].",
+   "en": "You write 3.5 with a decimal comma."
+  },
+  {
+   "v": "le sentiment",
+   "fr": "J'ai le [sentiment] qu'il ment.",
+   "en": "I have the feeling he's lying."
+  },
+  {
+   "v": "frustrer qqn",
+   "fr": "Ça me [frustre] de ne pas tout comprendre.",
+   "en": "It frustrates me not to understand everything."
+  },
+  {
+   "v": "être frustré/e",
+   "fr": "Je [suis frustré] quand je cherche mes mots.",
+   "en": "I get frustrated when I'm searching for my words."
+  },
+  {
+   "v": "le départ",
+   "fr": "Le [départ] est prévu à huit heures.",
+   "en": "Departure is planned for eight."
+  },
+  {
+   "v": "tenir compte de",
+   "fr": "Il faut [tenir compte de] la météo.",
+   "en": "You have to take the weather into account."
+  },
+  {
+   "v": "confondre",
+   "fr": "Je [confonds] toujours « talent » et « talon ».",
+   "en": "I always mix up \"talent\" and \"talon\"."
+  },
+  {
+   "v": "grosso modo",
+   "fr": "[Grosso modo], ça coûte cent euros.",
+   "en": "Roughly, it costs a hundred euros."
+  },
+  {
+   "v": "porter sur",
+   "fr": "La réunion [porte sur] le budget.",
+   "en": "The meeting is about the budget."
+  },
+  {
+   "v": "le réglage",
+   "fr": "Il faut changer les [réglages] du téléphone.",
+   "en": "You need to change the phone's settings."
+  },
+  {
+   "v": "un arbitrage",
+   "fr": "Il faut faire un [arbitrage] entre la vitesse et la qualité.",
+   "en": "You have to make a trade-off between speed and quality."
+  },
+  {
+   "v": "la tentative",
+   "fr": "Il a réussi à la première [tentative].",
+   "en": "He succeeded at the first attempt."
+  },
+  {
+   "v": "l'enjeu",
+   "fr": "L'[enjeu] de ce match est énorme.",
+   "en": "The stakes in this match are huge."
+  },
+  {
+   "v": "Parcoursup",
+   "fr": "Ma nièce s'inscrit sur [Parcoursup] pour la fac.",
+   "en": "My niece is applying to university on Parcoursup."
+  },
+  {
+   "v": "l'enseignement supérieur",
+   "fr": "L'[enseignement supérieur] est presque gratuit en France.",
+   "en": "Higher education is almost free in France."
+  },
+  {
+   "v": "faire confiance à qqn",
+   "fr": "Je te [fais confiance].",
+   "en": "I trust you."
+  },
+  {
+   "v": "plus ou moins",
+   "fr": "J'ai [plus ou moins] compris.",
+   "en": "I more or less understood."
+  },
+  {
+   "v": "le clavier",
+   "fr": "Mon [clavier] n'a pas d'accents.",
+   "en": "My keyboard has no accents."
+  },
+  {
+   "v": "être assis/e",
+   "fr": "Je [suis assis] à côté de la fenêtre.",
+   "en": "I'm sitting next to the window."
+  },
+  {
+   "v": "le calque",
+   "fr": "« Faire sens » est un [calque] de l'anglais : on dit « avoir du sens ».",
+   "en": "\"Faire sens\" is a calque from English: say \"avoir du sens\"."
+  },
+  {
+   "v": "la volonté",
+   "fr": "Avec de la [volonté], on arrive à tout.",
+   "en": "With willpower you can achieve anything."
+  },
+  {
+   "v": "à l’inverse",
+   "fr": "[À l'inverse], son frère est très timide.",
+   "en": "Conversely, his brother is very shy."
+  },
+  {
+   "v": "ingérable",
+   "fr": "Ce gamin est [ingérable] !",
+   "en": "This kid is unmanageable!"
+  },
+  {
+   "v": "aussitôt dit, aussitôt fait",
+   "fr": "Il voulait un chien : [aussitôt dit, aussitôt fait].",
+   "en": "He wanted a dog: no sooner said than done."
+  },
+  {
+   "v": "échouer",
+   "fr": "Il a [échoué] à son examen.",
+   "en": "He failed his exam."
+  },
+  {
+   "v": "biaisé/e",
+   "fr": "Cette étude est [biaisée].",
+   "en": "This study is biased."
+  },
+  {
+   "v": "au fur et à mesure",
+   "fr": "Je t'explique [au fur et à mesure].",
+   "en": "I'll explain as we go."
+  },
+  {
+   "v": "doubler",
+   "fr": "Les prix ont [doublé] en dix ans.",
+   "en": "Prices have doubled in ten years."
+  },
+  {
+   "v": "tripler",
+   "fr": "Le nombre de touristes a [triplé].",
+   "en": "The number of tourists has tripled."
+  },
+  {
+   "v": "le diable",
+   "fr": "Il a vendu son âme au [diable].",
+   "en": "He sold his soul to the devil."
+  },
+  {
+   "v": "une encre",
+   "fr": "J'écris à l'[encre] bleue.",
+   "en": "I write in blue ink."
+  },
+  {
+   "v": "soucieux/soucieuse",
+   "fr": "Il avait l'air [soucieux] ce matin.",
+   "en": "He looked worried this morning."
+  },
+  {
+   "v": "le sida",
+   "fr": "La lutte contre le [sida] continue.",
+   "en": "The fight against AIDS goes on."
+  },
+  {
+   "v": "adhérer à",
+   "fr": "J'[adhère] totalement [à] ton idée.",
+   "en": "I fully agree with your idea."
+  },
+  {
+   "v": "un organe",
+   "fr": "Le cœur est un [organe] vital.",
+   "en": "The heart is a vital organ."
+  },
+  {
+   "v": "varier",
+   "fr": "Les prix [varient] selon la saison.",
+   "en": "Prices vary depending on the season."
+  },
+  {
+   "v": "fondateur/fondatrice",
+   "fr": "Le [fondateur] de la start-up a trente ans.",
+   "en": "The start-up's founder is thirty."
+  },
+  {
+   "v": "le coût",
+   "fr": "Le [coût] de la vie est élevé à Paris.",
+   "en": "The cost of living is high in Paris."
+  },
+  {
+   "v": "Ah bon?",
+   "fr": "Il part vivre à Paris. [Ah bon] ? Je ne savais pas !",
+   "en": "He's moving to Paris. Really? I didn't know!"
+  },
+  {
+   "v": "Sérieux?",
+   "fr": "Tu as eu le poste ? [Sérieux] ? Bravo !",
+   "en": "You got the job? Seriously? Well done!"
+  },
+  {
+   "v": "Grave! (slang)",
+   "fr": "Tu viens ce soir ? [Grave] !",
+   "en": "Are you coming tonight? Totally!"
+  },
+  {
+   "v": "Trop bien!",
+   "fr": "On part au ski ensemble ? [Trop bien] !",
+   "en": "We're going skiing together? Awesome!"
+  },
+  {
+   "v": "critiquer",
+   "fr": "Il [critique] tout le temps ce que je fais.",
+   "en": "He's always criticising what I do."
+  },
+  {
+   "v": "être critiqué/e",
+   "fr": "Le nouveau film [est] très [critiqué].",
+   "en": "The new film is heavily criticised."
+  },
+  {
+   "v": "Asie",
+   "fr": "Elle a voyagé six mois en [Asie].",
+   "en": "She travelled in Asia for six months."
+  },
+  {
+   "v": "grossir",
+   "fr": "J'ai [grossi] pendant les vacances.",
+   "en": "I put on weight during the holidays."
+  },
+  {
+   "v": "maigrir",
+   "fr": "Il a [maigri] de cinq kilos.",
+   "en": "He lost five kilos."
+  },
+  {
+   "v": "dessus",
+   "fr": "Ne pose rien [dessus], c'est fragile.",
+   "en": "Don't put anything on top of it, it's fragile."
+  },
+  {
+   "v": "recouvrer",
+   "fr": "Il a enfin [recouvré] la vue après l'opération.",
+   "en": "He finally recovered his sight after the operation."
+  },
+  {
+   "v": "le bouleversement",
+   "fr": "La naissance du bébé a été un vrai [bouleversement].",
+   "en": "The baby's birth turned everything upside down."
+  },
+  {
+   "v": "enquêter",
+   "fr": "Un journaliste [enquête] sur l'affaire.",
+   "en": "A journalist is investigating the case."
+  },
+  {
+   "v": "prendre conscience",
+   "fr": "J'ai [pris conscience] de l'importance du sommeil.",
+   "en": "I became aware of how important sleep is."
+  },
+  {
+   "v": "le nourrisson",
+   "fr": "Le [nourrisson] dort presque toute la journée.",
+   "en": "The infant sleeps almost all day."
+  },
+  {
+   "v": "générer",
+   "fr": "L'IA peut [générer] du code en quelques secondes.",
+   "en": "AI can generate code in a few seconds."
+  },
+  {
+   "v": "établir",
+   "fr": "Il faut [établir] des règles claires.",
+   "en": "We need to establish clear rules."
+  },
+  {
+   "v": "à la tête de",
+   "fr": "Elle est [à la tête de] une équipe de dix personnes.",
+   "en": "She heads a team of ten people."
+  },
+  {
+   "v": "commettre",
+   "fr": "Il a [commis] une grosse erreur.",
+   "en": "He made a big mistake."
+  },
+  {
+   "v": "banal/e",
+   "fr": "C'est une histoire assez [banale].",
+   "en": "It's a fairly ordinary story."
+  },
+  {
+   "v": "élever",
+   "fr": "Elle a [élevé] trois enfants seule.",
+   "en": "She raised three children alone."
+  },
+  {
+   "v": "élevé/e",
+   "fr": "Les prix sont très [élevés] dans ce quartier.",
+   "en": "Prices are very high in this neighbourhood."
+  },
+  {
+   "v": "peut-être que",
+   "fr": "[Peut-être qu']il viendra plus tard.",
+   "en": "Maybe he'll come later."
+  },
+  {
+   "v": "la vengeance",
+   "fr": "La [vengeance] est un plat qui se mange froid.",
+   "en": "Revenge is a dish best served cold."
+  },
+  {
+   "v": "falsifier",
+   "fr": "Il a [falsifié] sa signature.",
+   "en": "He forged her signature."
+  },
+  {
+   "v": "le bracelet",
+   "fr": "Elle m'a offert un [bracelet] en argent.",
+   "en": "She gave me a silver bracelet."
+  },
+  {
+   "v": "la boucle",
+   "fr": "Elle a les cheveux en [boucles].",
+   "en": "She has curly hair."
+  },
+  {
+   "v": "en boucle",
+   "fr": "J'écoute cette chanson [en boucle].",
+   "en": "I'm listening to this song on repeat."
+  },
+  {
+   "v": "la boucle d'oreille",
+   "fr": "J'ai perdu une [boucle d'oreille].",
+   "en": "I lost an earring."
+  },
+  {
+   "v": "du tout au tout",
+   "fr": "Son attitude a changé [du tout au tout].",
+   "en": "His attitude changed completely."
+  },
+  {
+   "v": "la décennie",
+   "fr": "La dernière [décennie] a été marquée par la technologie.",
+   "en": "The last decade was marked by technology."
+  },
+  {
+   "v": "un espace",
+   "fr": "Il n'y a pas assez d'[espace] dans la valise.",
+   "en": "There isn't enough space in the suitcase."
+  },
+  {
+   "v": "baisser",
+   "fr": "Tu peux [baisser] la musique ?",
+   "en": "Can you turn the music down?"
+  },
+  {
+   "v": "faiblir",
+   "fr": "Le vent commence à [faiblir].",
+   "en": "The wind is starting to die down."
+  },
+  {
+   "v": "alterner qqch avec qqch",
+   "fr": "J'[alterne] le français [avec] l'italien.",
+   "en": "I alternate French with Italian."
+  },
+  {
+   "v": "penser pareil",
+   "fr": "Sur ce sujet, on [pense pareil].",
+   "en": "On this subject we think alike."
+  },
+  {
+   "v": "d’un côté ... de l’autre côté",
+   "fr": "[D'un côté], j'ai envie de partir ; [de l'autre], j'ai peur.",
+   "en": "On the one hand I want to leave; on the other, I'm scared."
+  },
+  {
+   "v": "rationnel/le",
+   "fr": "Essaie d'être [rationnel].",
+   "en": "Try to be rational."
+  },
+  {
+   "v": "Piquer",
+   "fr": "On m'a [piqué] mon vélo !",
+   "en": "Someone stole my bike!"
+  },
+  {
+   "v": "toujours pas",
+   "fr": "Il n'a [toujours pas] répondu à mon message.",
+   "en": "He still hasn't answered my message."
+  },
+  {
+   "v": "filtrer",
+   "fr": "Le videur [filtre] les gens à l'entrée.",
+   "en": "The bouncer screens people at the door."
+  },
+  {
+   "v": "sans filtre",
+   "fr": "Elle parle [sans filtre], c'est rafraîchissant.",
+   "en": "She speaks with no filter, it's refreshing."
+  },
+  {
+   "v": "le salopard",
+   "fr": "Ce [salopard] m'a menti !",
+   "en": "That bastard lied to me!"
+  },
+  {
+   "v": "le marin",
+   "fr": "Son grand-père était [marin].",
+   "en": "His grandfather was a sailor."
+  },
+  {
+   "v": "en sous-marin",
+   "fr": "Il a travaillé [en sous-marin] sur ce projet.",
+   "en": "He worked on this project secretly."
+  },
+  {
+   "v": "pas du tout",
+   "fr": "Je n'ai [pas du tout] froid.",
+   "en": "I'm not cold at all."
+  },
+  {
+   "v": "le bout du doigt",
+   "fr": "Je connais ce texte sur le [bout du doigt].",
+   "en": "I know this text by heart."
+  },
+  {
+   "v": "À mesure que",
+   "fr": "[À mesure que] le temps passe, je comprends mieux.",
+   "en": "As time goes by, I understand better."
+  },
+  {
+   "v": "le binôme",
+   "fr": "On travaille en [binôme] sur ce projet.",
+   "en": "We're working in pairs on this project."
+  },
+  {
+   "v": "un X sur Y",
+   "fr": "Un Français [sur] trois part en vacances l'hiver.",
+   "en": "One French person in three goes on holiday in winter."
+  },
+  {
+   "v": "le bac",
+   "fr": "Mets les bouteilles dans le [bac] jaune.",
+   "en": "Put the bottles in the yellow bin."
+  },
+  {
+   "v": "maquiller",
+   "fr": "Elle s'est [maquillée] pour la soirée.",
+   "en": "She put on make-up for the party."
+  },
+  {
+   "v": "le maquillage",
+   "fr": "Joli [maquillage] ! C'était pour Pourim ?",
+   "en": "Nice make-up! Was it for Purim?"
+  },
+  {
+   "v": "bousculer",
+   "fr": "Quelqu'un m'a [bousculé] dans le métro.",
+   "en": "Someone shoved me in the metro."
+  },
+  {
+   "v": "catégorique",
+   "fr": "Le médecin a été [catégorique] : pas de sport.",
+   "en": "The doctor was categorical: no sport."
+  },
+  {
+   "v": "gênant/e",
+   "fr": "C'était un silence très [gênant].",
+   "en": "It was a very awkward silence."
+  },
+  {
+   "v": "en effet",
+   "fr": "[En effet], tu avais raison.",
+   "en": "Indeed, you were right."
+  },
+  {
+   "v": "la ruine",
+   "fr": "Le château est en [ruine].",
+   "en": "The castle is in ruins."
+  },
+  {
+   "v": "acquérir",
+   "fr": "Il a [acquis] beaucoup d'expérience à l'étranger.",
+   "en": "He gained a lot of experience abroad."
+  },
+  {
+   "v": "le joyau",
+   "fr": "La Sainte-Chapelle est un [joyau] gothique.",
+   "en": "Sainte-Chapelle is a Gothic gem."
+  },
+  {
+   "v": "définitivement",
+   "fr": "Il a quitté Paris [définitivement].",
+   "en": "He left Paris for good."
+  },
+  {
+   "v": "la plante",
+   "fr": "J'ai oublié d'arroser mes [plantes].",
+   "en": "I forgot to water my plants."
+  },
+  {
+   "v": "vis-à-vis",
+   "fr": "À table, on était assis en [vis-à-vis].",
+   "en": "At the table we were sitting face to face."
+  },
+  {
+   "v": "vis-à-vis de qqn/qqch",
+   "fr": "Il est très honnête [vis-à-vis de] ses clients.",
+   "en": "He's very honest towards his clients."
+  },
+  {
+   "v": "tendu/e",
+   "fr": "L'ambiance était [tendue] pendant la réunion.",
+   "en": "The atmosphere was tense during the meeting."
+  },
+  {
+   "v": "tendre",
+   "fr": "Il m'a [tendu] la main.",
+   "en": "He held out his hand to me."
+  },
+  {
+   "v": "sur + a number",
+   "fr": "J'ai eu seize [sur] vingt à l'examen.",
+   "en": "I got sixteen out of twenty in the exam."
+  },
+  {
+   "v": "quand bien même",
+   "fr": "[Quand bien même] il pleuvrait, j'irais courir.",
+   "en": "Even if it rained, I'd go running."
+  },
+  {
+   "v": "tenace",
+   "fr": "Elle est [tenace], elle n'abandonne jamais.",
+   "en": "She's tenacious, she never gives up."
+  },
+  {
+   "v": "une allée",
+   "fr": "On s'est promenés dans les [allées] du parc.",
+   "en": "We walked along the paths in the park."
+  },
+  {
+   "v": "foutre",
+   "fr": "Qu'est-ce que tu [fous] ici ?",
+   "en": "What the hell are you doing here?"
+  },
+  {
+   "v": "éloigner",
+   "fr": "Ce travail m'[éloigne] de ma famille.",
+   "en": "This job takes me away from my family."
+  },
+  {
+   "v": "la carte bancaire (CB)",
+   "fr": "Je peux payer par [carte bancaire] ?",
+   "en": "Can I pay by card?"
+  },
+  {
+   "v": "en ce qui concerne",
+   "fr": "[En ce qui concerne] le prix, on en reparle.",
+   "en": "As for the price, we'll talk about it later."
+  },
+  {
+   "v": "joindre",
+   "fr": "Je n'arrive pas à le [joindre] au téléphone.",
+   "en": "I can't reach him on the phone."
+  },
+  {
+   "v": "le formulaire",
+   "fr": "Remplissez ce [formulaire], s'il vous plaît.",
+   "en": "Fill in this form, please."
+  },
+  {
+   "v": "espèces",
+   "fr": "Vous payez en [espèces] ou par carte ?",
+   "en": "Are you paying cash or by card?"
+  },
+  {
+   "v": "transmettre",
+   "fr": "Je vais [transmettre] ton message à l'équipe.",
+   "en": "I'll pass your message on to the team."
+  },
+  {
+   "v": "le règlement",
+   "fr": "Le [règlement] se fait à la réception.",
+   "en": "Payment is made at reception."
+  },
+  {
+   "v": "un abri",
+   "fr": "On s'est mis à l'[abri] sous un pont.",
+   "en": "We took shelter under a bridge."
+  },
+  {
+   "v": "le renseignement",
+   "fr": "Il travaillait dans le [renseignement].",
+   "en": "He worked in intelligence."
+  },
+  {
+   "v": "être déposé",
+   "fr": "Le colis [a été déposé] chez le voisin.",
+   "en": "The parcel was left with the neighbour."
+  },
+  {
+   "v": "un espion",
+   "fr": "Il se prend pour un [espion].",
+   "en": "He thinks he's a spy."
+  },
+  {
+   "v": "imaginaire",
+   "fr": "Ma nièce a un ami [imaginaire].",
+   "en": "My niece has an imaginary friend."
+  },
+  {
+   "v": "lointain",
+   "fr": "Il rêve de pays [lointains].",
+   "en": "He dreams of distant countries."
+  },
+  {
+   "v": "le décideur",
+   "fr": "Il faut convaincre les [décideurs].",
+   "en": "You have to convince the decision-makers."
+  },
+  {
+   "v": "méconnu/e",
+   "fr": "C'est un musée [méconnu] mais magnifique.",
+   "en": "It's a little-known but magnificent museum."
+  },
+  {
+   "v": "à l’abri de",
+   "fr": "Garde ce document [à l'abri de] l'humidité.",
+   "en": "Keep this document safe from damp."
+  },
+  {
+   "v": "faire pression sur",
+   "fr": "Ses parents [font pression sur] lui pour qu'il se marie.",
+   "en": "His parents are pressuring him to get married."
+  },
+  {
+   "v": "se faire prendre",
+   "fr": "Il [s'est fait prendre] sans billet dans le métro.",
+   "en": "He got caught without a ticket in the metro."
+  },
+  {
+   "v": "voire pire",
+   "fr": "Ça va prendre une heure, [voire pire].",
+   "en": "It'll take an hour, or even worse."
+  },
+  {
+   "v": "voire",
+   "fr": "C'est difficile, [voire] impossible.",
+   "en": "It's difficult, or even impossible."
+  },
+  {
+   "v": "le panache",
+   "fr": "Il a gagné avec [panache].",
+   "en": "He won with style."
+  },
+  {
+   "v": "le logiciel",
+   "fr": "On utilise un nouveau [logiciel] au bureau.",
+   "en": "We use new software at the office."
+  },
+  {
+   "v": "frimer",
+   "fr": "Arrête de [frimer] avec ta nouvelle voiture !",
+   "en": "Stop showing off with your new car!"
+  },
+  {
+   "v": "serrer",
+   "fr": "Ces chaussures me [serrent] trop.",
+   "en": "These shoes are too tight."
+  },
+  {
+   "v": "retenir",
+   "fr": "Je n'arrive pas à [retenir] ce mot.",
+   "en": "I can't remember this word."
+  },
+  {
+   "v": "la plainte",
+   "fr": "Elle a porté [plainte] au commissariat.",
+   "en": "She filed a complaint at the police station."
+  },
+  {
+   "v": "pas de ouf",
+   "fr": "Le resto était [pas de ouf], franchement.",
+   "en": "The restaurant wasn't that great, honestly."
+  },
+  {
+   "v": "être partant/e (slang)",
+   "fr": "Un ciné ce soir ? Je [suis partant] !",
+   "en": "A movie tonight? I'm up for it!"
+  },
+  {
+   "v": "En vrai",
+   "fr": "[En vrai], je préfère rester à la maison.",
+   "en": "Honestly, I'd rather stay home."
+  },
+  {
+   "v": "au pire",
+   "fr": "[Au pire], on prend un taxi.",
+   "en": "Worst case, we'll take a taxi."
+  },
+  {
+   "v": "au mieux",
+   "fr": "[Au mieux], on arrivera à minuit.",
+   "en": "At best we'll arrive at midnight."
+  },
+  {
+   "v": "en gros",
+   "fr": "[En gros], le projet est fini.",
+   "en": "Basically, the project is finished."
+  },
+  {
+   "v": "relancer",
+   "fr": "Elle ne m'a pas répondu, je vais la [relancer].",
+   "en": "She hasn't answered, I'll follow up with her."
+  },
+  {
+   "v": "pas donné",
+   "fr": "Ce resto est super, mais c'est [pas donné].",
+   "en": "This restaurant is great, but it isn't cheap."
+  },
+  {
+   "v": "se retrouver",
+   "fr": "On [se retrouve] devant le café à huit heures ?",
+   "en": "Shall we meet outside the café at eight?"
+  },
+  {
+   "v": "n'importe quoi",
+   "fr": "Tu dis [n'importe quoi] !",
+   "en": "You're talking nonsense!"
+  },
+  {
+   "v": "serrer qqn dans ses bras",
+   "fr": "Ma grand-mère m'a [serré dans ses bras].",
+   "en": "My grandmother hugged me."
+  },
+  {
+   "v": "le câlin",
+   "fr": "Viens, on se fait un [câlin].",
+   "en": "Come here, let's have a hug."
+  },
+  {
+   "v": "se serrer dans les bras",
+   "fr": "Ils [se sont serrés dans les bras] à l'aéroport.",
+   "en": "They hugged each other at the airport."
+  },
+  {
+   "v": "s'embrasser",
+   "fr": "Ils [se sont embrassés] sous la tour Eiffel.",
+   "en": "They kissed under the Eiffel Tower."
+  },
+  {
+   "v": "engueuler",
+   "fr": "Mon patron m'a [engueulé] pour le retard.",
+   "en": "My boss chewed me out for being late."
+  },
+  {
+   "v": "la pensée",
+   "fr": "Mes [pensées] vont à ta famille.",
+   "en": "My thoughts are with your family."
+  },
+  {
+   "v": "provisoire",
+   "fr": "C'est une solution [provisoire].",
+   "en": "It's a temporary solution."
+  },
+  {
+   "v": "attacher",
+   "fr": "[Attache] tes cheveux, il y a du vent.",
+   "en": "Tie your hair up, it's windy."
+  },
+  {
+   "v": "le travail d'équipe",
+   "fr": "Le succès, c'est du [travail d'équipe].",
+   "en": "Success is teamwork."
+  },
+  {
+   "v": "Quel hasard!",
+   "fr": "Toi ici ? [Quel hasard] !",
+   "en": "You here? What a coincidence!"
+  },
+  {
+   "v": "entretenir",
+   "fr": "Il faut [entretenir] son vélo régulièrement.",
+   "en": "You have to look after your bike regularly."
+  },
+  {
+   "v": "les grandes lignes",
+   "fr": "Je t'explique les [grandes lignes] du projet.",
+   "en": "I'll explain the broad outline of the project."
+  },
+  {
+   "v": "le/a marié/e",
+   "fr": "La [mariée] était magnifique.",
+   "en": "The bride was beautiful."
+  },
+  {
+   "v": "jusqu'ici",
+   "fr": "[Jusqu'ici], tout va bien.",
+   "en": "So far, so good."
+  },
+  {
+   "v": "planter qqn",
+   "fr": "Elle m'a [planté] au restaurant !",
+   "en": "She stood me up at the restaurant!"
+  },
+  {
+   "v": "avoir une galère",
+   "fr": "J'ai [eu une galère] avec mon téléphone.",
+   "en": "I had a problem with my phone."
+  },
+  {
+   "v": "la thune",
+   "fr": "Je n'ai plus de [thune] à la fin du mois.",
+   "en": "I'm out of cash at the end of the month."
+  },
+  {
+   "v": "le décalage horaire",
+   "fr": "Avec le [décalage horaire], je suis crevé.",
+   "en": "With the jet lag I'm exhausted."
+  },
+  {
+   "v": "avoir tendance à + infinitive",
+   "fr": "J'[ai tendance à] parler trop vite.",
+   "en": "I tend to speak too fast."
+  },
+  {
+   "v": "tout droit",
+   "fr": "Allez [tout droit], puis à gauche.",
+   "en": "Go straight ahead, then left."
+  },
+  {
+   "v": "le friperie",
+   "fr": "J'ai trouvé cette veste dans une [friperie] du Marais.",
+   "en": "I found this jacket in a second-hand shop in the Marais."
+  },
+  {
+   "v": "rassurer",
+   "fr": "Son sourire m'a [rassuré].",
+   "en": "Her smile reassured me."
+  },
+  {
+   "v": "de tout et de rien",
+   "fr": "On a parlé [de tout et de rien].",
+   "en": "We talked about this and that."
+  },
+  {
+   "v": "télécharger",
+   "fr": "Tu peux [télécharger] l'appli gratuitement.",
+   "en": "You can download the app for free."
+  },
+  {
+   "v": "un état d'esprit",
+   "fr": "J'aime son [état d'esprit] positif.",
+   "en": "I love his positive mindset."
+  },
+  {
+   "v": "Purée ! (L'argot)",
+   "fr": "[Purée], j'ai oublié mes clés !",
+   "en": "Darn, I forgot my keys!"
+  },
+  {
+   "v": "la purée",
+   "fr": "Ma mère fait la meilleure [purée] du monde.",
+   "en": "My mother makes the best mashed potatoes in the world."
+  },
+  {
+   "v": "Contredire",
+   "fr": "Il me [contredit] tout le temps.",
+   "en": "He contradicts me all the time."
+  },
+  {
+   "v": "cibler",
+   "fr": "La pub [cible] les jeunes.",
+   "en": "The ad targets young people."
+  },
+  {
+   "v": "le remède",
+   "fr": "Le meilleur [remède] contre le stress, c'est le sport.",
+   "en": "The best remedy for stress is exercise."
+  },
+  {
+   "v": "le casque",
+   "fr": "Mets ton [casque] pour faire du snowboard.",
+   "en": "Put your helmet on to snowboard."
+  },
+  {
+   "v": "se défouler",
+   "fr": "Je vais courir pour [me défouler].",
+   "en": "I'm going for a run to let off steam."
+  },
+  {
+   "v": "le vocal",
+   "fr": "Je t'envoie un [vocal], c'est plus simple.",
+   "en": "I'll send you a voice message, it's easier."
+  },
+  {
+   "v": "Avoir la gueule de bois",
+   "fr": "Il [a la gueule de bois] après la soirée.",
+   "en": "He's hungover after the party."
+  },
+  {
+   "v": "laisser un pourboire",
+   "fr": "En France, on n'est pas obligé de [laisser un pourboire].",
+   "en": "In France you don't have to leave a tip."
+  },
+  {
+   "v": "le bouquin",
+   "fr": "Tu as fini ton [bouquin] ?",
+   "en": "Have you finished your book?"
+  },
+  {
+   "v": "De loin",
+   "fr": "[De loin], je t'ai pris pour mon frère.",
+   "en": "From a distance I mistook you for my brother."
+  },
+  {
+   "v": "accuser qqn de qqch",
+   "fr": "On l'a [accusé de] vol.",
+   "en": "He was accused of theft."
+  },
+  {
+   "v": "encore moins",
+   "fr": "Je n'aime pas le café, et [encore moins] sans sucre.",
+   "en": "I don't like coffee, and even less without sugar."
+  },
+  {
+   "v": "encore plus",
+   "fr": "Paris est [encore plus] beau sous la neige.",
+   "en": "Paris is even more beautiful in the snow."
+  },
+  {
+   "v": "la cellule",
+   "fr": "Le prisonnier est resté dans sa [cellule].",
+   "en": "The prisoner stayed in his cell."
+  },
+  {
+   "v": "jumeau/jumelle",
+   "fr": "Elle a un frère [jumeau].",
+   "en": "She has a twin brother."
+  },
+  {
+   "v": "la voie",
+   "fr": "Le train part de la [voie] 3.",
+   "en": "The train leaves from track 3."
+  },
+  {
+   "v": "le mètre",
+   "fr": "La piste fait cinq cents [mètres].",
+   "en": "The slope is five hundred metres long."
+  },
+  {
+   "v": "à peu près",
+   "fr": "C'est à [peu près] cinq minutes à pied.",
+   "en": "It's about five minutes on foot."
+  },
+  {
+   "v": "il paraît que",
+   "fr": "[Il paraît qu']il va neiger ce week-end.",
+   "en": "Apparently it's going to snow this weekend."
+  },
+  {
+   "v": "le paraître (noun)",
+   "fr": "Sur Instagram, tout est dans le [paraître].",
+   "en": "On Instagram it's all about appearances."
+  },
+  {
+   "v": "le couche-tard",
+   "fr": "Je suis un vrai [couche-tard].",
+   "en": "I'm a real night owl."
+  },
+  {
+   "v": "ralentir",
+   "fr": "[Ralentis], il y a une école.",
+   "en": "Slow down, there's a school."
+  },
+  {
+   "v": "une épicerie",
+   "fr": "Il y a une [épicerie] ouverte jusqu'à minuit.",
+   "en": "There's a grocery shop open until midnight."
+  },
+  {
+   "v": "tout à l'heure",
+   "fr": "Je t'appelle [tout à l'heure].",
+   "en": "I'll call you in a bit."
+  },
+  {
+   "v": "donner sa langue au chat",
+   "fr": "Je ne trouve pas, je [donne ma langue au chat].",
+   "en": "I can't get it, I give up."
+  },
+  {
+   "v": "le retour",
+   "fr": "Le vol [retour] est le 5 janvier.",
+   "en": "The return flight is on 5 January."
+  },
+  {
+   "v": "retourner",
+   "fr": "Je vais [retourner] au Louvre demain.",
+   "en": "I'm going back to the Louvre tomorrow."
+  },
+  {
+   "v": "vriller",
+   "fr": "Il a complètement [vrillé] après la dispute.",
+   "en": "He completely lost it after the argument."
+  },
+  {
+   "v": "bondé/e",
+   "fr": "Le métro était [bondé] ce matin.",
+   "en": "The metro was packed this morning."
+  },
+  {
+   "v": "accéder à",
+   "fr": "Je n'arrive pas à [accéder à] mon compte.",
+   "en": "I can't access my account."
+  },
+  {
+   "v": "ronfler",
+   "fr": "Mon voisin de dortoir [ronfle] fort.",
+   "en": "My dorm neighbour snores loudly."
+  },
+  {
+   "v": "faillir",
+   "fr": "J'ai [failli] tomber dans l'escalier.",
+   "en": "I almost fell down the stairs."
+  },
+  {
+   "v": "Tant mieux",
+   "fr": "Tu as trouvé un appart ? [Tant mieux] !",
+   "en": "You found a flat? All the better!"
+  },
+  {
+   "v": "tenir à qqn/qqch",
+   "fr": "Je [tiens] beaucoup [à] ma grand-mère.",
+   "en": "I care a lot about my grandmother."
+  },
+  {
+   "v": "tenir à + infinitive",
+   "fr": "Je [tiens à] te remercier.",
+   "en": "I really want to thank you."
+  },
+  {
+   "v": "sagement",
+   "fr": "Les enfants attendent [sagement].",
+   "en": "The children are waiting quietly."
+  },
+  {
+   "v": "balancer",
+   "fr": "Il a [balancé] son copain à la police.",
+   "en": "He snitched on his friend to the police."
+  },
+  {
+   "v": "ça ne te regarde pas",
+   "fr": "Mon salaire ? [Ça ne te regarde pas] !",
+   "en": "My salary? That's none of your business!"
+  },
+  {
+   "v": "la Bible",
+   "fr": "Ma grand-mère lit la [Bible] tous les soirs.",
+   "en": "My grandmother reads the Bible every evening."
+  },
+  {
+   "v": "la sieste éclair",
+   "fr": "Une [sieste éclair] de vingt minutes, et je suis en forme.",
+   "en": "A twenty-minute power nap and I'm fresh."
+  },
+  {
+   "v": "élargir",
+   "fr": "Ce voyage a [élargi] mes horizons.",
+   "en": "This trip broadened my horizons."
+  },
+  {
+   "v": "recaler",
+   "fr": "Il s'est fait [recaler] à l'entrée de la boîte.",
+   "en": "He was turned away at the club door."
+  },
+  {
+   "v": "la fratrie",
+   "fr": "Je suis l'aîné d'une [fratrie] de quatre.",
+   "en": "I'm the eldest of four siblings."
+  },
+  {
+   "v": "l'aîné/e",
+   "fr": "C'est moi l'[aîné] de la famille.",
+   "en": "I'm the eldest in the family."
+  },
+  {
+   "v": "le cadet / la cadette",
+   "fr": "Mon frère [cadet] habite encore chez nos parents.",
+   "en": "My younger brother still lives with our parents."
+  },
+  {
+   "v": "animé/e",
+   "fr": "Belleville est un quartier très [animé].",
+   "en": "Belleville is a very lively area."
+  },
+  {
+   "v": "la passe décisive",
+   "fr": "Il a fait la [passe décisive] pour le but.",
+   "en": "He made the assist for the goal."
+  },
+  {
+   "v": "le contretemps",
+   "fr": "Désolé, j'ai eu un [contretemps].",
+   "en": "Sorry, I ran into a hitch."
+  },
+  {
+   "v": "rendre",
+   "fr": "Je te [rends] ton livre demain.",
+   "en": "I'll give you your book back tomorrow."
+  },
+  {
+   "v": "ça se tente",
+   "fr": "Un date avec elle ? [Ça se tente] !",
+   "en": "A date with her? It's worth a try!"
+  },
+  {
+   "v": "le flic",
+   "fr": "Les [flics] sont arrivés en deux minutes.",
+   "en": "The cops arrived in two minutes."
+  },
+  {
+   "v": "verrouiller",
+   "fr": "N'oublie pas de [verrouiller] la porte.",
+   "en": "Don't forget to lock the door."
+  },
+  {
+   "v": "le créneau",
+   "fr": "Tu as un [créneau] libre jeudi ?",
+   "en": "Do you have a free slot on Thursday?"
+  },
+  {
+   "v": "La grippe",
+   "fr": "J'ai attrapé la [grippe].",
+   "en": "I caught the flu."
+  },
+  {
+   "v": "Impeccable",
+   "fr": "Ton français est [impeccable] !",
+   "en": "Your French is flawless!"
+  },
+  {
+   "v": "Le péché (from pécher)",
+   "fr": "La gourmandise est mon [péché] mignon.",
+   "en": "Sweet food is my guilty pleasure."
+  },
+  {
+   "v": "la gorgée",
+   "fr": "Juste une [gorgée], c'est très fort.",
+   "en": "Just a sip, it's very strong."
+  },
+  {
+   "v": "le couvercle",
+   "fr": "Mets le [couvercle] sur la casserole.",
+   "en": "Put the lid on the pan."
+  },
+  {
+   "v": "le minuteur",
+   "fr": "Mets le [minuteur] sur dix minutes.",
+   "en": "Set the timer for ten minutes."
+  },
+  {
+   "v": "Le feu bas/moyen/haut",
+   "fr": "Laisse cuire à [feu moyen] pendant vingt minutes.",
+   "en": "Cook over medium heat for twenty minutes."
+  },
+  {
+   "v": "la cacahuète",
+   "fr": "Il est allergique aux [cacahuètes].",
+   "en": "He's allergic to peanuts."
+  },
+  {
+   "v": "le bouton",
+   "fr": "Appuie sur le [bouton] rouge.",
+   "en": "Press the red button."
+  },
+  {
+   "v": "épingler",
+   "fr": "J'ai [épinglé] le message dans le groupe.",
+   "en": "I pinned the message in the group."
+  },
+  {
+   "v": "à vrai dire",
+   "fr": "[À vrai dire], je ne connais personne là-bas.",
+   "en": "To be honest, I don't know anyone there."
+  },
+  {
+   "v": "encadrer",
+   "fr": "Je dois [encadrer] deux nouveaux développeurs.",
+   "en": "I have to mentor two new developers."
+  },
+  {
+   "v": "assigner",
+   "fr": "Je lui ai [assigné] une nouvelle tâche.",
+   "en": "I assigned her a new task."
+  },
+  {
+   "v": "se faire choper",
+   "fr": "Il [s'est fait choper] en train de tricher.",
+   "en": "He got caught cheating."
+  },
+  {
+   "v": "Résumer",
+   "fr": "Tu peux [résumer] la réunion en deux phrases ?",
+   "en": "Can you sum up the meeting in two sentences?"
+  },
+  {
+   "v": "Le cumin",
+   "fr": "Ma grand-mère met du [cumin] dans les carottes.",
+   "en": "My grandmother puts cumin in the carrots."
+  },
+  {
+   "v": "À voix haute",
+   "fr": "Je répète les phrases [à voix haute].",
+   "en": "I repeat the sentences aloud."
+  },
+  {
+   "v": "une commune",
+   "fr": "Alfortville est une [commune] du Val-de-Marne.",
+   "en": "Alfortville is a municipality in Val-de-Marne."
+  },
+  {
+   "v": "réclamer",
+   "fr": "Les salariés [réclament] une augmentation.",
+   "en": "The employees are demanding a raise."
+  },
+  {
+   "v": "la manifestation",
+   "fr": "Il y a une [manifestation] place de la République.",
+   "en": "There's a protest at Place de la République."
+  },
+  {
+   "v": "la rigueur",
+   "fr": "Ce travail demande beaucoup de [rigueur].",
+   "en": "This job requires a lot of rigour."
+  },
+  {
+   "v": "se durcir",
+   "fr": "Les règles [se sont durcies] cette année.",
+   "en": "The rules got stricter this year."
+  },
+  {
+   "v": "se déguiser",
+   "fr": "Pour Pourim, je [me suis déguisé] en pirate.",
+   "en": "For Purim I dressed up as a pirate."
+  },
+  {
+   "v": "rôtir",
+   "fr": "On fait [rôtir] le poulet au four.",
+   "en": "We roast the chicken in the oven."
+  },
+  {
+   "v": "la laitue",
+   "fr": "Ajoute de la [laitue] dans le sandwich.",
+   "en": "Add some lettuce to the sandwich."
+  },
+  {
+   "v": "Plutôt bien",
+   "fr": "Ça s'est passé [plutôt bien].",
+   "en": "It went pretty well."
+  },
+  {
+   "v": "charmant/e",
+   "fr": "Quel quartier [charmant] !",
+   "en": "What a charming neighbourhood!"
+  },
+  {
+   "v": "le cauchemar",
+   "fr": "J'ai fait un [cauchemar] cette nuit.",
+   "en": "I had a nightmare last night."
+  },
+  {
+   "v": "la fiche",
+   "fr": "Remplis la [fiche] d'inscription.",
+   "en": "Fill in the registration form."
+  },
+  {
+   "v": "rejoindre qqn",
+   "fr": "Je te [rejoins] au café dans dix minutes.",
+   "en": "I'll meet you at the café in ten minutes."
+  },
+  {
+   "v": "à l'heure",
+   "fr": "Elle est payée [à l'heure].",
+   "en": "She's paid by the hour."
+  },
+  {
+   "v": "à la journée",
+   "fr": "On peut louer les skis [à la journée].",
+   "en": "You can rent skis by the day."
+  },
+  {
+   "v": "le commissariat",
+   "fr": "J'ai porté plainte au [commissariat].",
+   "en": "I filed a complaint at the police station."
+  },
+  {
+   "v": "la prévision",
+   "fr": "Les [prévisions] annoncent de la neige.",
+   "en": "The forecast says snow."
+  },
+  {
+   "v": "en vouloir à qqn",
+   "fr": "Tu m'[en veux] encore ?",
+   "en": "Are you still angry with me?"
+  },
+  {
+   "v": "lâche",
+   "fr": "Il est trop [lâche] pour lui dire la vérité.",
+   "en": "He's too cowardly to tell her the truth."
+  },
+  {
+   "v": "le délire",
+   "fr": "C'était un vrai [délire], cette soirée !",
+   "en": "That party was totally crazy!"
+  },
+  {
+   "v": "complet/e",
+   "fr": "Désolé, l'hôtel est [complet].",
+   "en": "Sorry, the hotel is full."
+  },
+  {
+   "v": "une auberge de jeunesse",
+   "fr": "Je dors dans une [auberge de jeunesse] du Marais.",
+   "en": "I'm staying in a youth hostel in the Marais."
+  },
+  {
+   "v": "La poisse",
+   "fr": "Mon vol est annulé, quelle [poisse] !",
+   "en": "My flight's cancelled, what bad luck!"
+  },
+  {
+   "v": "passer un appel",
+   "fr": "Je dois [passer un appel] rapide.",
+   "en": "I need to make a quick call."
+  },
+  {
+   "v": "se charger de qqch",
+   "fr": "Je [me charge des] réservations.",
+   "en": "I'll take care of the bookings."
+  },
+  {
+   "v": "Louper",
+   "fr": "J'ai [loupé] mon train de deux minutes.",
+   "en": "I missed my train by two minutes."
+  },
+  {
+   "v": "Au secours!",
+   "fr": "[Au secours] ! Quelqu'un est tombé à l'eau !",
+   "en": "Help! Someone's fallen in the water!"
+  },
+  {
+   "v": "surmonter",
+   "fr": "Elle a [surmonté] sa peur de l'avion.",
+   "en": "She overcame her fear of flying."
+  },
+  {
+   "v": "Dénoncer",
+   "fr": "Il a [dénoncé] la corruption dans son entreprise.",
+   "en": "He spoke out against the corruption in his company."
+  },
+  {
+   "v": "dans le cadre de",
+   "fr": "[Dans le cadre de] mon travail, je voyage souvent.",
+   "en": "As part of my job I travel often."
+  },
+  {
+   "v": "le moustique",
+   "fr": "J'ai été piqué par un [moustique].",
+   "en": "I got bitten by a mosquito."
+  },
+  {
+   "v": "les produits laitiers",
+   "fr": "Il ne mange pas de [produits laitiers].",
+   "en": "He doesn't eat dairy products."
+  },
+  {
+   "v": "la charcuterie",
+   "fr": "On a pris une planche de [charcuterie] et de fromages.",
+   "en": "We had a board of cold cuts and cheese."
+  },
+  {
+   "v": "Le rasoir",
+   "fr": "J'ai oublié mon [rasoir] à la maison.",
+   "en": "I forgot my razor at home."
+  },
+  {
+   "v": "se raser",
+   "fr": "Je [me rase] tous les matins.",
+   "en": "I shave every morning."
+  },
+  {
+   "v": "le dortoir",
+   "fr": "Le [dortoir] a huit lits.",
+   "en": "The dorm has eight beds."
+  },
+  {
+   "v": "entendre dire que qqch",
+   "fr": "J'ai [entendu dire que] le musée était gratuit le dimanche.",
+   "en": "I heard that the museum is free on Sundays."
+  },
+  {
+   "v": "ouvert/e",
+   "fr": "La boulangerie est [ouverte] le dimanche ?",
+   "en": "Is the bakery open on Sundays?"
+  },
+  {
+   "v": "un essai",
+   "fr": "Le premier [essai] était raté, mais le deuxième était bon.",
+   "en": "The first attempt failed, but the second was good."
+  },
+  {
+   "v": "s'y retrouver",
+   "fr": "Avec toutes ces lignes de métro, je ne [m'y retrouve] pas.",
+   "en": "With all these metro lines, I can't find my way."
+  },
+  {
+   "v": "le quei",
+   "fr": "Le train arrive sur le [quai] numéro 5.",
+   "en": "The train arrives at platform 5."
+  },
+  {
+   "v": "recharger",
+   "fr": "Je dois [recharger] mon téléphone.",
+   "en": "I need to charge my phone."
+  },
+  {
+   "v": "la bande",
+   "fr": "Il est venu avec toute sa [bande] de potes.",
+   "en": "He came with his whole gang of friends."
+  },
+  {
+   "v": "faire le nécessaire",
+   "fr": "Ne t'inquiète pas, je vais [faire le nécessaire].",
+   "en": "Don't worry, I'll do what's needed."
+  },
+  {
+   "v": "suffire",
+   "fr": "Deux heures, ça [suffit] pour visiter le musée.",
+   "en": "Two hours is enough to visit the museum."
+  },
+  {
+   "v": "venir chercher qqn",
+   "fr": "Je [viens te chercher] à l'aéroport.",
+   "en": "I'll come and pick you up at the airport."
+  },
+  {
+   "v": "compter + inf",
+   "fr": "Je [compte] rester deux semaines.",
+   "en": "I plan to stay two weeks."
+  },
+  {
+   "v": "compter qqch / qqn",
+   "fr": "[Compte] les verres, on est combien ?",
+   "en": "Count the glasses, how many of us are there?"
+  },
+  {
+   "v": "la bouffe",
+   "fr": "La [bouffe] était excellente !",
+   "en": "The food was excellent!"
+  },
+  {
+   "v": "je n'y peux rien",
+   "fr": "Le train est en retard, [je n'y peux rien].",
+   "en": "The train is late, there's nothing I can do."
+  },
+  {
+   "v": "s'en prendre à qqn/qqch",
+   "fr": "Pourquoi tu [t'en prends à] moi ?",
+   "en": "Why are you having a go at me?"
+  },
+  {
+   "v": "rendre qqn + adj",
+   "fr": "Le froid me [rend] fou.",
+   "en": "The cold drives me crazy."
+  },
+  {
+   "v": "inquiet/e",
+   "fr": "Ma mère est [inquiète] quand je voyage seul.",
+   "en": "My mother worries when I travel alone."
+  },
+  {
+   "v": "être navré/e",
+   "fr": "Je [suis navré] pour le retard.",
+   "en": "I'm very sorry for the delay."
+  },
+  {
+   "v": "le fil",
+   "fr": "J'ai perdu le [fil] de la conversation.",
+   "en": "I lost the thread of the conversation."
+  },
+  {
+   "v": "la radio",
+   "fr": "J'écoute la [radio] française en voiture.",
+   "en": "I listen to French radio in the car."
+  },
+  {
+   "v": "lister",
+   "fr": "Je vais [lister] les choses à faire avant le départ.",
+   "en": "I'll list the things to do before leaving."
+  },
+  {
+   "v": "la menthe",
+   "fr": "Un thé à la [menthe], comme au Maroc.",
+   "en": "A mint tea, like in Morocco."
+  },
+  {
+   "v": "le machin",
+   "fr": "Passe-moi le [machin] là, sur la table.",
+   "en": "Pass me the thingy there, on the table."
+  },
+  {
+   "v": "en trop",
+   "fr": "J'ai un billet [en trop] pour le concert.",
+   "en": "I have a spare ticket for the concert."
+  },
+  {
+   "v": "La drogue",
+   "fr": "La [drogue] est un vrai problème dans ce quartier.",
+   "en": "Drugs are a real problem in this neighbourhood."
+  },
+  {
+   "v": "s'affranchir de",
+   "fr": "Il veut [s'affranchir de] l'avis des autres.",
+   "en": "He wants to free himself from other people's opinions."
+  },
+  {
+   "v": "autre que",
+   "fr": "Tu n'as rien d'[autre que] du café ?",
+   "en": "Don't you have anything other than coffee?"
+  },
+  {
+   "v": "à l'ancienne",
+   "fr": "Ma grand-mère cuisine [à l'ancienne].",
+   "en": "My grandmother cooks the old-fashioned way."
+  },
+  {
+   "v": "sourd/e",
+   "fr": "Parle plus fort, il est un peu [sourd].",
+   "en": "Speak louder, he's a bit deaf."
+  },
+  {
+   "v": "froisser",
+   "fr": "Ne [froisse] pas ta chemise dans la valise.",
+   "en": "Don't crumple your shirt in the suitcase."
+  },
+  {
+   "v": "le pli",
+   "fr": "Il y a un [pli] sur ton pantalon.",
+   "en": "There's a crease in your trousers."
+  },
+  {
+   "v": "Sans contact",
+   "fr": "Je paie [sans contact] avec mon téléphone.",
+   "en": "I pay contactless with my phone."
+  },
+  {
+   "v": "la clarté",
+   "fr": "J'apprécie la [clarté] de tes explications.",
+   "en": "I appreciate the clarity of your explanations."
+  },
+  {
+   "v": "paumer",
+   "fr": "J'ai encore [paumé] mes écouteurs.",
+   "en": "I lost my earphones again."
+  },
+  {
+   "v": "s'effondrer",
+   "fr": "Elle [s'est effondrée] en larmes.",
+   "en": "She broke down in tears."
+  },
+  {
+   "v": "le sachet",
+   "fr": "Un [sachet] de thé, s'il vous plaît.",
+   "en": "A tea bag, please."
+  },
+  {
+   "v": "transformé/e",
+   "fr": "Évite les produits [transformés].",
+   "en": "Avoid processed foods."
+  },
+  {
+   "v": "le plateau",
+   "fr": "Les acteurs sont montés sur le [plateau].",
+   "en": "The actors went up on stage."
+  },
+  {
+   "v": "s'en aller",
+   "fr": "Il est tard, je [m'en vais].",
+   "en": "It's late, I'm off."
+  },
+  {
+   "v": "le geste",
+   "fr": "C'est un beau [geste] de sa part.",
+   "en": "That's a kind gesture on his part."
+  },
+  {
+   "v": "bien joué !",
+   "fr": "Tu as trouvé un appart ? [Bien joué] !",
+   "en": "You found a flat? Nice one!"
+  },
+  {
+   "v": "le poids",
+   "fr": "Ma valise dépasse le [poids] autorisé.",
+   "en": "My suitcase is over the weight limit."
+  },
+  {
+   "v": "être sous l'eau",
+   "fr": "Cette semaine, je [suis sous l'eau].",
+   "en": "This week I'm swamped."
+  },
+  {
+   "v": "hormis",
+   "fr": "[Hormis] le froid, tout était parfait.",
+   "en": "Apart from the cold, everything was perfect."
+  },
+  {
+   "v": "réaliser",
+   "fr": "Il a [réalisé] son rêve : vivre à Paris.",
+   "en": "He made his dream come true: living in Paris."
+  },
+  {
+   "v": "Ah mince !",
+   "fr": "[Ah mince], j'ai oublié mon parapluie !",
+   "en": "Oh shoot, I forgot my umbrella!"
+  },
+  {
+   "v": "tel quel",
+   "fr": "Laisse la chambre [telle quelle].",
+   "en": "Leave the room as it is."
+  },
+  {
+   "v": "en soi",
+   "fr": "[En soi], ce n'est pas grave.",
+   "en": "In itself, it's no big deal."
+  },
+  {
+   "v": "efficace",
+   "fr": "Cette méthode est très [efficace].",
+   "en": "This method is very effective."
+  },
+  {
+   "v": "inefficace",
+   "fr": "Ce médicament est [inefficace].",
+   "en": "This medicine is ineffective."
+  },
+  {
+   "v": "tenir qqn au courant",
+   "fr": "[Tiens-moi au courant] pour samedi !",
+   "en": "Keep me posted about Saturday!"
+  },
+  {
+   "v": "Entre guillemets",
+   "fr": "C'est mon « ami », [entre guillemets].",
+   "en": "He's my \"friend\", so to speak."
+  },
+  {
+   "v": "procrastiner",
+   "fr": "J'ai encore [procrastiné] toute la soirée.",
+   "en": "I procrastinated all evening again."
+  },
+  {
+   "v": "la citation",
+   "fr": "C'est une [citation] de Victor Hugo.",
+   "en": "It's a quote from Victor Hugo."
+  },
+  {
+   "v": "défaire",
+   "fr": "Je n'ai pas encore [défait] ma valise.",
+   "en": "I haven't unpacked my suitcase yet."
+  },
+  {
+   "v": "la racine",
+   "fr": "Ce mot a la même [racine] en hébreu.",
+   "en": "This word has the same root in Hebrew."
+  },
+  {
+   "v": "Quoi de mieux ?",
+   "fr": "Un café en terrasse au soleil : [quoi de mieux] ?",
+   "en": "A coffee on a terrace in the sun: what could be better?"
+  },
+  {
+   "v": "relire",
+   "fr": "Tu peux [relire] mon mail avant que je l'envoie ?",
+   "en": "Can you reread my email before I send it?"
+  },
+  {
+   "v": "la voyelle",
+   "fr": "« Œuf » commence par une [voyelle].",
+   "en": "\"Œuf\" starts with a vowel."
+  },
+  {
+   "v": "le recrutement",
+   "fr": "Je participe au [recrutement] de l'équipe.",
+   "en": "I take part in hiring for the team."
+  },
+  {
+   "v": "tenir bon",
+   "fr": "C'est dur, mais [tiens bon] !",
+   "en": "It's hard, but hang in there!"
+  },
+  {
+   "v": "la satisfaction",
+   "fr": "Quelle [satisfaction] de comprendre un film sans sous-titres !",
+   "en": "What satisfaction to understand a film without subtitles!"
+  },
+  {
+   "v": "surcoté/e",
+   "fr": "Ce restaurant est un peu [surcoté].",
+   "en": "This restaurant is a bit overrated."
+  },
+  {
+   "v": "sous-coté/e",
+   "fr": "Ce quartier est [sous-coté].",
+   "en": "This neighbourhood is underrated."
+  },
+  {
+   "v": "avoir de mal à + inf",
+   "fr": "J'[ai du mal à] comprendre quand ils parlent vite.",
+   "en": "I struggle to understand when they speak fast."
+  },
+  {
+   "v": "une envie pressante",
+   "fr": "Excuse-moi, j'ai une [envie pressante].",
+   "en": "Excuse me, I really need the toilet."
+  },
+  {
+   "v": "S'en sortir",
+   "fr": "Ne t'inquiète pas, je vais [m'en sortir].",
+   "en": "Don't worry, I'll manage."
+  },
+  {
+   "v": "Convoiter",
+   "fr": "Il [convoite] le poste de son chef.",
+   "en": "He covets his boss's job."
+  },
+  {
+   "v": "recommencer à zéro",
+   "fr": "Après la rupture, il a dû [recommencer à zéro].",
+   "en": "After the breakup he had to start from scratch."
+  },
+  {
+   "v": "le registre soutenu",
+   "fr": "« Je vous prie de bien vouloir... », c'est du [registre soutenu].",
+   "en": "\"Je vous prie de bien vouloir...\" is formal register."
+  },
+  {
+   "v": "faire de nouvelles rencontres",
+   "fr": "À Paris, je veux [faire de nouvelles rencontres].",
+   "en": "In Paris I want to meet new people."
+  },
+  {
+   "v": "bidon",
+   "fr": "Cette excuse est complètement [bidon].",
+   "en": "That excuse is completely fake."
+  },
+  {
+   "v": "pudique",
+   "fr": "Il est [pudique], il ne parle pas de ses sentiments.",
+   "en": "He's reserved, he doesn't talk about his feelings."
+  },
+  {
+   "v": "la relève",
+   "fr": "À six heures, l'équipe de nuit prend la [relève].",
+   "en": "At six the night shift takes over."
+  },
+  {
+   "v": "La vaisselle",
+   "fr": "Je fais la [vaisselle] après le dîner.",
+   "en": "I do the dishes after dinner."
+  },
+  {
+   "v": "Parcourir",
+   "fr": "J'ai [parcouru] le document rapidement.",
+   "en": "I skimmed through the document quickly."
+  },
+  {
+   "v": "Rafraîchir",
+   "fr": "Une limonade pour se [rafraîchir] ?",
+   "en": "A lemonade to cool down?"
+  },
+  {
+   "v": "la bouchée",
+   "fr": "Goûte juste une [bouchée] !",
+   "en": "Just try one bite!"
+  },
+  {
+   "v": "le séjour",
+   "fr": "Bon [séjour] à Paris !",
+   "en": "Have a nice stay in Paris!"
+  },
+  {
+   "v": "Participer à",
+   "fr": "Je vais [participer à] un échange linguistique.",
+   "en": "I'm going to take part in a language exchange."
+  },
+  {
+   "v": "Poser",
+   "fr": "[Pose] ton sac ici.",
+   "en": "Put your bag down here."
+  },
+  {
+   "v": "le deuil",
+   "fr": "La famille est en [deuil].",
+   "en": "The family is in mourning."
+  },
+  {
+   "v": "ne pas calculer qqn",
+   "fr": "Elle ne m'a même pas [calculé] !",
+   "en": "She didn't even notice me!"
+  },
+  {
+   "v": "se tailler",
+   "fr": "La soirée est nulle, on [se taille] ?",
+   "en": "The party's rubbish, shall we get out of here?"
+  },
+  {
+   "v": "la gourde",
+   "fr": "J'ai toujours ma [gourde] dans mon sac.",
+   "en": "I always have my water bottle in my bag."
+  },
+  {
+   "v": "à gogo",
+   "fr": "Au brunch, il y avait des crêpes [à gogo].",
+   "en": "At the brunch there were crêpes galore."
+  },
+  {
+   "v": "une emprise",
+   "fr": "Il a une [emprise] totale sur elle.",
+   "en": "He has total control over her."
+  },
+  {
+   "v": "le poil",
+   "fr": "Il y a des [poils] de chat sur mon pull.",
+   "en": "There's cat hair on my jumper."
+  },
+  {
+   "v": "la ruelle",
+   "fr": "On s'est perdus dans les [ruelles] de Montmartre.",
+   "en": "We got lost in the little streets of Montmartre."
+  },
+  {
+   "v": "Le cochon",
+   "fr": "Il mange comme un [cochon] !",
+   "en": "He eats like a pig!"
+  },
+  {
+   "v": "Le virage",
+   "fr": "Ralentis avant le [virage].",
+   "en": "Slow down before the bend."
+  },
+  {
+   "v": "un imprévu",
+   "fr": "Désolé, j'ai un [imprévu], on peut décaler ?",
+   "en": "Sorry, something came up, can we reschedule?"
+  },
+  {
+   "v": "La veille",
+   "fr": "La [veille] de Noël, on dîne en famille.",
+   "en": "On Christmas Eve we have dinner as a family."
+  },
+  {
+   "v": "Être du matin/soir",
+   "fr": "Tu [es] plutôt [du matin] ou du soir ?",
+   "en": "Are you more of a morning or a night person?"
+  },
+  {
+   "v": "la vache",
+   "fr": "[La vache], il fait froid !",
+   "en": "Holy cow, it's cold!"
+  },
+  {
+   "v": "le talent",
+   "fr": "Mon [talent] caché : faire danser les grands-mères aux mariages.",
+   "en": "My hidden talent: getting grandmas dancing at weddings."
+  },
+  {
+   "v": "la cachette",
+   "fr": "Le chat a une [cachette] sous le lit.",
+   "en": "The cat has a hiding place under the bed."
+  },
+  {
+   "v": "le talon",
+   "fr": "Elle a mis ses [talons] pour la soirée.",
+   "en": "She put on her heels for the party."
+  },
+  {
+   "v": "Enflammer",
+   "fr": "Il a [enflammé] la piste de danse.",
+   "en": "He set the dance floor on fire."
   }
  ]
 }
