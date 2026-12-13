@@ -2232,7 +2232,9 @@
     }
     return ctxLoading;
   }
-  function ctxKey(fr) { return labKey(fr).replace(/^(le|la|les|l'|un|une|des|du) ?/, ''); }
+  // A whole article and its space, or l': "les coulisses" is "coulisses",
+  // "une émeute" is "emeute", and "lever" keeps its "le".
+  function ctxKey(fr) { return labKey(fr).replace(/^(?:(?:les|le|la|une|un|des|du) |l')/, ''); }
   function ctxEntryFor(fr) {
     if (!ctxData) return null;
     var k = ctxKey(fr), padded = ' ' + k + ' ', i, x;
